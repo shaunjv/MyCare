@@ -1,0 +1,365 @@
+{
+  "schema": "careguide-ocr-table-local-v1",
+  "documentType": "table",
+  "status": "needs_review",
+  "confirmed": false,
+  "rawText": "FICTIONAL PRESCRIPTION / OCR EVALUATION ONLY\nMedication order\nPatient Name: Taylor Mock Patient ID: DEMO-P012\nPrescription Date: 12 October 2026 Prescriber: Dr. Avery Example\nClinic: Demo Cedar Clinic\nMedicine Name Dosage Duration\n1) TAB Demo Pine 5 mg 1 tablet orally once daily 3 days\nTot: 10 tablets\n2) TAB Demo Maple 10 mg 2 tablets orally twice daily 4 days\n(after meals)\nDEMO DOCUMENT 12 | NOCLINICAL USE | PAGE1 OF 1",
+  "fields": {
+    "patient": {
+      "value": "Taylor Mock",
+      "candidates": [
+        {
+          "value": "Taylor Mock",
+          "sourceText": "Patient Name: Taylor Mock Patient ID: DEMO-P012",
+          "confidence": 87.0
+        },
+        {
+          "value": "Taylor Mock",
+          "sourceText": "Patient Name: Taylor Mock",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "patient_id": {
+      "value": "DEMO-P012",
+      "candidates": [
+        {
+          "value": "DEMO-P012",
+          "sourceText": "Patient Name: Taylor Mock Patient ID: DEMO-P012",
+          "confidence": 87.0
+        }
+      ]
+    },
+    "prescription_date": {
+      "value": "12 October 2026 Prescriber: Dr. Avery Example",
+      "candidates": [
+        {
+          "value": "12 October 2026 Prescriber: Dr. Avery Example",
+          "sourceText": "Prescription Date: 12 October 2026 Prescriber: Dr. Avery Example",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "advice": {
+      "value": "",
+      "candidates": []
+    },
+    "follow_up": {
+      "value": "",
+      "candidates": []
+    },
+    "prescriber": {
+      "value": "",
+      "candidates": []
+    },
+    "facility": {
+      "value": "Demo Cedar Clinic",
+      "candidates": [
+        {
+          "value": "Demo Cedar Clinic",
+          "sourceText": "Clinic: Demo Cedar Clinic",
+          "confidence": 96.0
+        },
+        {
+          "value": "Demo Cedar Clinic",
+          "sourceText": "Clinic: Demo Cedar Clinic",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "prescription_reference": {
+      "value": "",
+      "candidates": []
+    },
+    "visit_reference": {
+      "value": "",
+      "candidates": []
+    },
+    "specialty": {
+      "value": "",
+      "candidates": []
+    },
+    "age": {
+      "value": "",
+      "candidates": []
+    },
+    "sex": {
+      "value": "",
+      "candidates": []
+    },
+    "gender": {
+      "value": "",
+      "candidates": []
+    },
+    "date_of_birth": {
+      "value": "",
+      "candidates": []
+    },
+    "registration_number": {
+      "value": "",
+      "candidates": []
+    },
+    "qualification": {
+      "value": "",
+      "candidates": []
+    },
+    "prescriber_department": {
+      "value": "",
+      "candidates": []
+    },
+    "facility_department": {
+      "value": "",
+      "candidates": []
+    }
+  },
+  "medicines": [
+    {
+      "name": {
+        "value": "TAB Demo Pine 5 mg",
+        "candidates": [
+          {
+            "value": "TAB Demo Pine 5 mg",
+            "sourceText": "1) TAB Demo Pine 5 mg",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "1 tablet orally once daily",
+        "candidates": [
+          {
+            "value": "1 tablet orally once daily",
+            "sourceText": "1 tablet orally once daily",
+            "confidence": 94.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "",
+        "candidates": []
+      },
+      "duration": {
+        "value": "3 days",
+        "candidates": [
+          {
+            "value": "3 days",
+            "sourceText": "3 days",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "10 tablets",
+        "candidates": [
+          {
+            "value": "10 tablets",
+            "sourceText": "Tot: 10 tablets",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "strength": {
+        "value": "5 mg",
+        "candidates": [
+          {
+            "value": "5 mg",
+            "sourceText": "TAB Demo Pine 5 mg",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "dose": {
+        "value": "1 tablet",
+        "candidates": [
+          {
+            "value": "1 tablet",
+            "sourceText": "1 tablet orally once daily",
+            "confidence": 94.0
+          }
+        ]
+      },
+      "route": {
+        "value": "orally",
+        "candidates": [
+          {
+            "value": "orally",
+            "sourceText": "1 tablet orally once daily",
+            "confidence": 94.0
+          }
+        ]
+      },
+      "frequency": {
+        "value": "once daily",
+        "candidates": [
+          {
+            "value": "once daily",
+            "sourceText": "1 tablet orally once daily",
+            "confidence": 94.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "TAB",
+        "candidates": [
+          {
+            "value": "TAB",
+            "sourceText": "TAB Demo Pine 5 mg",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    },
+    {
+      "name": {
+        "value": "TAB Demo Maple 10 mg",
+        "candidates": [
+          {
+            "value": "TAB Demo Maple 10 mg",
+            "sourceText": "2) TAB Demo Maple 10 mg",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "2 tablets orally twice daily (after meals)",
+        "candidates": [
+          {
+            "value": "2 tablets orally twice daily (after meals)",
+            "sourceText": "2 tablets orally twice daily (after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "after meals",
+        "candidates": [
+          {
+            "value": "after meals",
+            "sourceText": "(after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "duration": {
+        "value": "4 days",
+        "candidates": [
+          {
+            "value": "4 days",
+            "sourceText": "4 days",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "10 mg",
+        "candidates": [
+          {
+            "value": "10 mg",
+            "sourceText": "TAB Demo Maple 10 mg",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "dose": {
+        "value": "2 tablets",
+        "candidates": [
+          {
+            "value": "2 tablets",
+            "sourceText": "2 tablets orally twice daily (after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "route": {
+        "value": "orally",
+        "candidates": [
+          {
+            "value": "orally",
+            "sourceText": "2 tablets orally twice daily (after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "frequency": {
+        "value": "twice daily",
+        "candidates": [
+          {
+            "value": "twice daily",
+            "sourceText": "2 tablets orally twice daily (after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "TAB",
+        "candidates": [
+          {
+            "value": "TAB",
+            "sourceText": "TAB Demo Maple 10 mg",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    }
+  ],
+  "issues": [],
+  "processingMs": 1407,
+  "settings": {
+    "enhance": true,
+    "rotation": 0,
+    "layout": "detect"
+  },
+  "scope": "Printed English OCR review draft; not a treatment plan."
+}

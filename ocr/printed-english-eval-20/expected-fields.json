@@ -1,0 +1,817 @@
+[
+  {
+    "file": "rx-01-single.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "single",
+    "fields": {
+      "patient": "Alex Demo",
+      "patient_id": "DEMO-P001",
+      "prescription_date": "01 October 2026",
+      "prescriber": "Dr. Taylor Mock",
+      "specialty": "General Practice",
+      "facility": "Demo Harbor Hospital",
+      "prescription_reference": "DEMO-RX001",
+      "visit_reference": "DEMO-V001",
+      "advice": "",
+      "follow_up": "",
+      "product": "Cedar Sample Gel",
+      "frequency": "Twice daily",
+      "duration": "3 days",
+      "strength": "1%",
+      "dose": "",
+      "route": "Topical"
+    },
+    "medicines": []
+  },
+  {
+    "file": "rx-02-single.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "single",
+    "fields": {
+      "patient": "Jordan Example",
+      "patient_id": "DEMO-P002",
+      "prescription_date": "02 October 2026",
+      "prescriber": "Dr. Casey Test",
+      "specialty": "General Practice",
+      "facility": "Demo Orchard Clinic",
+      "prescription_reference": "DEMO-RX002",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": "",
+      "product": "Harbor Demo Gel",
+      "frequency": "Every 8 hours",
+      "duration": "4 days",
+      "strength": "",
+      "dose": "",
+      "route": ""
+    },
+    "medicines": []
+  },
+  {
+    "file": "rx-03-single.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "single",
+    "fields": {
+      "patient": "Morgan Sample",
+      "patient_id": "DEMO-P003",
+      "prescription_date": "03 October 2026",
+      "prescriber": "Dr. Riley Fixture",
+      "specialty": "",
+      "facility": "Demo Cedar Clinic",
+      "prescription_reference": "DEMO-RX003",
+      "visit_reference": "DEMO-V003",
+      "advice": "",
+      "follow_up": "",
+      "product": "Orchard Mock Gel",
+      "frequency": "Once daily",
+      "duration": "5 days",
+      "strength": "1%",
+      "dose": "One pump",
+      "route": "Topical"
+    },
+    "medicines": []
+  },
+  {
+    "file": "rx-04-single.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "single",
+    "fields": {
+      "patient": "Taylor Mock",
+      "patient_id": "DEMO-P004",
+      "prescription_date": "04 October 2026",
+      "prescriber": "Dr. Avery Example",
+      "specialty": "General Practice",
+      "facility": "Demo Harbor Hospital",
+      "prescription_reference": "",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": "",
+      "product": "Meadow Fixture Gel",
+      "frequency": "Twice daily",
+      "duration": "6 days",
+      "strength": "",
+      "dose": "",
+      "route": ""
+    },
+    "medicines": []
+  },
+  {
+    "file": "rx-05-single.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "single",
+    "fields": {
+      "patient": "Casey Test",
+      "patient_id": "DEMO-P005",
+      "prescription_date": "05 October 2026",
+      "prescriber": "Dr. Robin Demo",
+      "specialty": "General Practice",
+      "facility": "Demo Orchard Clinic",
+      "prescription_reference": "DEMO-RX005",
+      "visit_reference": "DEMO-V005",
+      "advice": "",
+      "follow_up": "",
+      "product": "River Example Gel",
+      "frequency": "Every 8 hours",
+      "duration": "7 days",
+      "strength": "1%",
+      "dose": "",
+      "route": "Topical"
+    },
+    "medicines": []
+  },
+  {
+    "file": "rx-06-single.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "single",
+    "fields": {
+      "patient": "Riley Fixture",
+      "patient_id": "DEMO-P006",
+      "prescription_date": "06 October 2026",
+      "prescriber": "Dr. Alex Demo",
+      "specialty": "",
+      "facility": "Demo Cedar Clinic",
+      "prescription_reference": "DEMO-RX006",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": "",
+      "product": "Pine Test Gel",
+      "frequency": "Once daily",
+      "duration": "8 days",
+      "strength": "",
+      "dose": "One pump",
+      "route": ""
+    },
+    "medicines": []
+  },
+  {
+    "file": "rx-07-table.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "table",
+    "fields": {
+      "patient": "Avery Example",
+      "patient_id": "DEMO-P007",
+      "prescription_date": "07 October 2026",
+      "prescriber": "Dr. Jordan Example",
+      "specialty": "General Practice",
+      "facility": "Demo Harbor Hospital",
+      "prescription_reference": "DEMO-RX007",
+      "visit_reference": "DEMO-V007",
+      "advice": "Bring this mock document to review.",
+      "follow_up": "28-10-2026"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Cedar 5 mg",
+        "dosage": "1 tablet orally twice daily (after meals)",
+        "strength": "5 mg",
+        "dose": "1 tablet",
+        "route": "orally",
+        "frequency": "twice daily",
+        "food_timing": "after meals",
+        "duration": "6 days",
+        "quantity": "10 tablets"
+      },
+      {
+        "name": "TAB Demo Harbor 10 mg",
+        "dosage": "2 tablets orally every 8 hours",
+        "strength": "10 mg",
+        "dose": "2 tablets",
+        "route": "orally",
+        "frequency": "every 8 hours",
+        "food_timing": "",
+        "duration": "7 days",
+        "quantity": ""
+      },
+      {
+        "name": "TAB Demo Orchard 15 mg",
+        "dosage": "3 tablets orally once daily (after meals)",
+        "strength": "15 mg",
+        "dose": "3 tablets",
+        "route": "orally",
+        "frequency": "once daily",
+        "food_timing": "after meals",
+        "duration": "8 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-08-table.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "table",
+    "fields": {
+      "patient": "Robin Demo",
+      "patient_id": "DEMO-P008",
+      "prescription_date": "08 October 2026",
+      "prescriber": "Dr. Morgan Sample",
+      "specialty": "General Practice",
+      "facility": "Demo Orchard Clinic",
+      "prescription_reference": "",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": ""
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Harbor 5 mg",
+        "dosage": "1 tablet orally every 8 hours",
+        "strength": "5 mg",
+        "dose": "1 tablet",
+        "route": "orally",
+        "frequency": "every 8 hours",
+        "food_timing": "",
+        "duration": "3 days",
+        "quantity": "10 tablets"
+      },
+      {
+        "name": "TAB Demo Orchard 10 mg",
+        "dosage": "2 tablets orally once daily (after meals)",
+        "strength": "10 mg",
+        "dose": "2 tablets",
+        "route": "orally",
+        "frequency": "once daily",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-09-table.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "table",
+    "fields": {
+      "patient": "Alex Demo",
+      "patient_id": "DEMO-P009",
+      "prescription_date": "09 October 2026",
+      "prescriber": "Dr. Taylor Mock",
+      "specialty": "",
+      "facility": "Demo Cedar Clinic",
+      "prescription_reference": "DEMO-RX009",
+      "visit_reference": "DEMO-V009",
+      "advice": "Bring this mock document to review.",
+      "follow_up": "28-10-2026"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Orchard 5 mg",
+        "dosage": "1 tablet orally once daily (after meals)",
+        "strength": "5 mg",
+        "dose": "1 tablet",
+        "route": "orally",
+        "frequency": "once daily",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": "10 tablets"
+      },
+      {
+        "name": "TAB Demo River 10 mg",
+        "dosage": "2 tablets orally twice daily",
+        "strength": "10 mg",
+        "dose": "2 tablets",
+        "route": "orally",
+        "frequency": "twice daily",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": ""
+      },
+      {
+        "name": "TAB Demo Meadow 15 mg",
+        "dosage": "3 tablets orally every 8 hours (after meals)",
+        "strength": "15 mg",
+        "dose": "3 tablets",
+        "route": "orally",
+        "frequency": "every 8 hours",
+        "food_timing": "after meals",
+        "duration": "6 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-10-table.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "table",
+    "fields": {
+      "patient": "Jordan Example",
+      "patient_id": "DEMO-P010",
+      "prescription_date": "10 October 2026",
+      "prescriber": "Dr. Casey Test",
+      "specialty": "General Practice",
+      "facility": "Demo Harbor Hospital",
+      "prescription_reference": "DEMO-RX010",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": ""
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo River 5 mg",
+        "dosage": "1 tablet orally twice daily",
+        "strength": "5 mg",
+        "dose": "1 tablet",
+        "route": "orally",
+        "frequency": "twice daily",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": "10 tablets"
+      },
+      {
+        "name": "TAB Demo Meadow 10 mg",
+        "dosage": "2 tablets orally every 8 hours (after meals)",
+        "strength": "10 mg",
+        "dose": "2 tablets",
+        "route": "orally",
+        "frequency": "every 8 hours",
+        "food_timing": "after meals",
+        "duration": "6 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-11-table.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "table",
+    "fields": {
+      "patient": "Morgan Sample",
+      "patient_id": "DEMO-P011",
+      "prescription_date": "11 October 2026",
+      "prescriber": "Dr. Riley Fixture",
+      "specialty": "General Practice",
+      "facility": "Demo Orchard Clinic",
+      "prescription_reference": "DEMO-RX011",
+      "visit_reference": "DEMO-V011",
+      "advice": "Bring this mock document to review.",
+      "follow_up": "28-10-2026"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Meadow 5 mg",
+        "dosage": "1 tablet orally every 8 hours (after meals)",
+        "strength": "5 mg",
+        "dose": "1 tablet",
+        "route": "orally",
+        "frequency": "every 8 hours",
+        "food_timing": "after meals",
+        "duration": "6 days",
+        "quantity": "10 tablets"
+      },
+      {
+        "name": "TAB Demo Pine 10 mg",
+        "dosage": "2 tablets orally once daily",
+        "strength": "10 mg",
+        "dose": "2 tablets",
+        "route": "orally",
+        "frequency": "once daily",
+        "food_timing": "",
+        "duration": "7 days",
+        "quantity": ""
+      },
+      {
+        "name": "TAB Demo Maple 15 mg",
+        "dosage": "3 tablets orally twice daily (after meals)",
+        "strength": "15 mg",
+        "dose": "3 tablets",
+        "route": "orally",
+        "frequency": "twice daily",
+        "food_timing": "after meals",
+        "duration": "8 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-12-table.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "table",
+    "fields": {
+      "patient": "Taylor Mock",
+      "patient_id": "DEMO-P012",
+      "prescription_date": "12 October 2026",
+      "prescriber": "Dr. Avery Example",
+      "specialty": "",
+      "facility": "Demo Cedar Clinic",
+      "prescription_reference": "",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": ""
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Pine 5 mg",
+        "dosage": "1 tablet orally once daily",
+        "strength": "5 mg",
+        "dose": "1 tablet",
+        "route": "orally",
+        "frequency": "once daily",
+        "food_timing": "",
+        "duration": "3 days",
+        "quantity": "10 tablets"
+      },
+      {
+        "name": "TAB Demo Maple 10 mg",
+        "dosage": "2 tablets orally twice daily (after meals)",
+        "strength": "10 mg",
+        "dose": "2 tablets",
+        "route": "orally",
+        "frequency": "twice daily",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-13-table.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "table",
+    "fields": {
+      "patient": "Casey Test",
+      "patient_id": "DEMO-P013",
+      "prescription_date": "13 October 2026",
+      "prescriber": "Dr. Robin Demo",
+      "specialty": "General Practice",
+      "facility": "Demo Harbor Hospital",
+      "prescription_reference": "DEMO-RX013",
+      "visit_reference": "DEMO-V013",
+      "advice": "Bring this mock document to review.",
+      "follow_up": "28-10-2026"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Maple 5 mg",
+        "dosage": "1 tablet orally twice daily (after meals)",
+        "strength": "5 mg",
+        "dose": "1 tablet",
+        "route": "orally",
+        "frequency": "twice daily",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": "10 tablets"
+      },
+      {
+        "name": "TAB Demo Cedar 10 mg",
+        "dosage": "2 tablets orally every 8 hours",
+        "strength": "10 mg",
+        "dose": "2 tablets",
+        "route": "orally",
+        "frequency": "every 8 hours",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": ""
+      },
+      {
+        "name": "TAB Demo Harbor 15 mg",
+        "dosage": "3 tablets orally once daily (after meals)",
+        "strength": "15 mg",
+        "dose": "3 tablets",
+        "route": "orally",
+        "frequency": "once daily",
+        "food_timing": "after meals",
+        "duration": "6 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-14-notes.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "notes",
+    "fields": {
+      "patient": "Riley Fixture",
+      "patient_id": "DEMO-P014",
+      "prescription_date": "14 October 2026",
+      "prescriber": "Dr. Alex Demo",
+      "specialty": "General Practice",
+      "facility": "Demo Orchard Clinic",
+      "prescription_reference": "DEMO-RX014",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": "Review after 2 weeks"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Cedar",
+        "dosage": "5 mg 0-0-1 X 4 days after meals",
+        "strength": "5 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "0-0-1",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": ""
+      },
+      {
+        "name": "SYP Demo Harbor",
+        "dosage": "5 mL 1-0-1 X 5 days",
+        "strength": "",
+        "dose": "5 mL",
+        "route": "",
+        "frequency": "1-0-1",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-15-notes.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "notes",
+    "fields": {
+      "patient": "Avery Example",
+      "patient_id": "DEMO-P015",
+      "prescription_date": "15 October 2026",
+      "prescriber": "Dr. Jordan Example",
+      "specialty": "",
+      "facility": "Demo Cedar Clinic",
+      "prescription_reference": "DEMO-RX015",
+      "visit_reference": "DEMO-V015",
+      "advice": "ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.",
+      "follow_up": "FOLLOW UP ON MONDAY AT 3 PM"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Harbor",
+        "dosage": "5 mg 1-0-1 X 4 days after meals Review the written directions at the next visit.",
+        "strength": "5 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "1-0-1",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": ""
+      },
+      {
+        "name": "SYP Demo Orchard",
+        "dosage": "5 mL 1-1-1 X 5 days",
+        "strength": "",
+        "dose": "5 mL",
+        "route": "",
+        "frequency": "1-1-1",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": ""
+      },
+      {
+        "name": "TAB Demo River",
+        "dosage": "15 mg 0-0-1",
+        "strength": "15 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "0-0-1",
+        "food_timing": "",
+        "duration": "",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-16-notes.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "notes",
+    "fields": {
+      "patient": "Robin Demo",
+      "patient_id": "DEMO-P016",
+      "prescription_date": "16 October 2026",
+      "prescriber": "Dr. Morgan Sample",
+      "specialty": "General Practice",
+      "facility": "Demo Harbor Hospital",
+      "prescription_reference": "",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": "Review after 2 weeks"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Orchard",
+        "dosage": "5 mg 1-1-1 X 4 days after meals",
+        "strength": "5 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "1-1-1",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": ""
+      },
+      {
+        "name": "SYP Demo River",
+        "dosage": "5 mL 0-0-1 X 5 days",
+        "strength": "",
+        "dose": "5 mL",
+        "route": "",
+        "frequency": "0-0-1",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-17-notes.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "notes",
+    "fields": {
+      "patient": "Alex Demo",
+      "patient_id": "DEMO-P017",
+      "prescription_date": "17 October 2026",
+      "prescriber": "Dr. Taylor Mock",
+      "specialty": "General Practice",
+      "facility": "Demo Orchard Clinic",
+      "prescription_reference": "DEMO-RX017",
+      "visit_reference": "DEMO-V017",
+      "advice": "ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.",
+      "follow_up": "FOLLOW UP ON MONDAY AT 3 PM"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo River",
+        "dosage": "5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.",
+        "strength": "5 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "0-0-1",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": ""
+      },
+      {
+        "name": "SYP Demo Meadow",
+        "dosage": "5 mL 1-0-1 X 5 days",
+        "strength": "",
+        "dose": "5 mL",
+        "route": "",
+        "frequency": "1-0-1",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": ""
+      },
+      {
+        "name": "TAB Demo Pine",
+        "dosage": "15 mg 1-1-1",
+        "strength": "15 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "1-1-1",
+        "food_timing": "",
+        "duration": "",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-18-notes.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "notes",
+    "fields": {
+      "patient": "Jordan Example",
+      "patient_id": "DEMO-P018",
+      "prescription_date": "18 October 2026",
+      "prescriber": "Dr. Casey Test",
+      "specialty": "",
+      "facility": "Demo Cedar Clinic",
+      "prescription_reference": "DEMO-RX018",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": "Review after 2 weeks"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Meadow",
+        "dosage": "5 mg 1-0-1 X 4 days after meals",
+        "strength": "5 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "1-0-1",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": ""
+      },
+      {
+        "name": "SYP Demo Pine",
+        "dosage": "5 mL 1-1-1 X 5 days",
+        "strength": "",
+        "dose": "5 mL",
+        "route": "",
+        "frequency": "1-1-1",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-19-notes.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "notes",
+    "fields": {
+      "patient": "Morgan Sample",
+      "patient_id": "DEMO-P019",
+      "prescription_date": "19 October 2026",
+      "prescriber": "Dr. Riley Fixture",
+      "specialty": "General Practice",
+      "facility": "Demo Harbor Hospital",
+      "prescription_reference": "DEMO-RX019",
+      "visit_reference": "DEMO-V019",
+      "advice": "ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.",
+      "follow_up": "FOLLOW UP ON MONDAY AT 3 PM"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Pine",
+        "dosage": "5 mg 1-1-1 X 4 days after meals Review the written directions at the next visit.",
+        "strength": "5 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "1-1-1",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": ""
+      },
+      {
+        "name": "SYP Demo Maple",
+        "dosage": "5 mL 0-0-1 X 5 days",
+        "strength": "",
+        "dose": "5 mL",
+        "route": "",
+        "frequency": "0-0-1",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": ""
+      },
+      {
+        "name": "TAB Demo Cedar",
+        "dosage": "15 mg 1-0-1",
+        "strength": "15 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "1-0-1",
+        "food_timing": "",
+        "duration": "",
+        "quantity": ""
+      }
+    ]
+  },
+  {
+    "file": "rx-20-notes.png",
+    "language": "English",
+    "style": "fully typed",
+    "documentType": "notes",
+    "fields": {
+      "patient": "Taylor Mock",
+      "patient_id": "DEMO-P020",
+      "prescription_date": "20 October 2026",
+      "prescriber": "Dr. Avery Example",
+      "specialty": "General Practice",
+      "facility": "Demo Orchard Clinic",
+      "prescription_reference": "",
+      "visit_reference": "",
+      "advice": "",
+      "follow_up": "Review after 2 weeks"
+    },
+    "medicines": [
+      {
+        "name": "TAB Demo Maple",
+        "dosage": "5 mg 0-0-1 X 4 days after meals",
+        "strength": "5 mg",
+        "dose": "",
+        "route": "",
+        "frequency": "0-0-1",
+        "food_timing": "after meals",
+        "duration": "4 days",
+        "quantity": ""
+      },
+      {
+        "name": "SYP Demo Cedar",
+        "dosage": "5 mL 1-0-1 X 5 days",
+        "strength": "",
+        "dose": "5 mL",
+        "route": "",
+        "frequency": "1-0-1",
+        "food_timing": "",
+        "duration": "5 days",
+        "quantity": ""
+      }
+    ]
+  }
+]

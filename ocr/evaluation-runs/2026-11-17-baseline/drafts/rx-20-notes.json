@@ -1,0 +1,359 @@
+{
+  "schema": "careguide-ocr-document-local-v1",
+  "documentType": "notes",
+  "status": "needs_review",
+  "confirmed": false,
+  "rawText": "FICTIONAL PRESCRIPTION / OCR EVALUATION ONLY\nOutpatient record\nPatient Name: Taylor Mock Patient ID: DEMO-P020\nPrescription Date: 20 October 2026 Prescriber: Dr. Avery Example\nClinic: Demo Orchard Clinic Specialty: General Practice\nADV\nTAB Demo Maple 5 mg 0-0-1 X 4 days after meals\nSYP Demo Cedar 5 mL 1-0-1 X 5 days\nReview after 2 weeks\nDEMO DOCUMENT 20 | NOCLINICAL USE | PAGE 1 OF 1",
+  "fields": {
+    "patient": {
+      "value": "Taylor Mock",
+      "candidates": [
+        {
+          "value": "Taylor Mock",
+          "sourceText": "Patient Name: Taylor Mock Patient ID: DEMO-P020",
+          "confidence": 92.0
+        },
+        {
+          "value": "Taylor Mock",
+          "sourceText": "Patient Name: Taylor Mock",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "patient_id": {
+      "value": "DEMO-P020",
+      "candidates": [
+        {
+          "value": "DEMO-P020",
+          "sourceText": "Patient Name: Taylor Mock Patient ID: DEMO-P020",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "prescription_date": {
+      "value": "20 October 2026 Prescriber: Dr. Avery Example",
+      "candidates": [
+        {
+          "value": "20 October 2026 Prescriber: Dr. Avery Example",
+          "sourceText": "Prescription Date: 20 October 2026 Prescriber: Dr. Avery Example",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "advice": {
+      "value": "",
+      "candidates": []
+    },
+    "follow_up": {
+      "value": "Review after 2 weeks",
+      "candidates": [
+        {
+          "value": "Review after 2 weeks",
+          "sourceText": "Review after 2 weeks",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "prescriber": {
+      "value": "",
+      "candidates": []
+    },
+    "facility": {
+      "value": "",
+      "candidates": [
+        {
+          "value": "Demo Orchard Clinic Specialty: General Practice",
+          "sourceText": "Clinic: Demo Orchard Clinic Specialty: General Practice",
+          "confidence": 96.0
+        },
+        {
+          "value": "Demo Orchard Clinic",
+          "sourceText": "Clinic: Demo Orchard Clinic",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "prescription_reference": {
+      "value": "",
+      "candidates": []
+    },
+    "visit_reference": {
+      "value": "",
+      "candidates": []
+    },
+    "specialty": {
+      "value": "General Practice",
+      "candidates": [
+        {
+          "value": "General Practice",
+          "sourceText": "Clinic: Demo Orchard Clinic Specialty: General Practice",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "age": {
+      "value": "",
+      "candidates": []
+    },
+    "sex": {
+      "value": "",
+      "candidates": []
+    },
+    "gender": {
+      "value": "",
+      "candidates": []
+    },
+    "date_of_birth": {
+      "value": "",
+      "candidates": []
+    },
+    "registration_number": {
+      "value": "",
+      "candidates": []
+    },
+    "qualification": {
+      "value": "",
+      "candidates": []
+    },
+    "prescriber_department": {
+      "value": "",
+      "candidates": []
+    },
+    "facility_department": {
+      "value": "",
+      "candidates": []
+    }
+  },
+  "medicines": [
+    {
+      "name": {
+        "value": "TAB Demo Maple",
+        "candidates": [
+          {
+            "value": "TAB Demo Maple",
+            "sourceText": "TAB Demo Maple 5 mg 0-0-1 X 4 days after meals",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "5 mg 0-0-1 X 4 days after meals",
+        "candidates": [
+          {
+            "value": "5 mg 0-0-1 X 4 days after meals",
+            "sourceText": "TAB Demo Maple 5 mg 0-0-1 X 4 days after meals",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "after meals",
+        "candidates": [
+          {
+            "value": "after meals",
+            "sourceText": "TAB Demo Maple 5 mg 0-0-1 X 4 days after meals",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "duration": {
+        "value": "4 days",
+        "candidates": [
+          {
+            "value": "4 days",
+            "sourceText": "TAB Demo Maple 5 mg 0-0-1 X 4 days after meals",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "5 mg",
+        "candidates": [
+          {
+            "value": "5 mg",
+            "sourceText": "5 mg 0-0-1 X 4 days after meals",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "dose": {
+        "value": "",
+        "candidates": []
+      },
+      "route": {
+        "value": "",
+        "candidates": []
+      },
+      "frequency": {
+        "value": "0-0-1",
+        "candidates": [
+          {
+            "value": "0-0-1",
+            "sourceText": "5 mg 0-0-1 X 4 days after meals",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "TAB",
+        "candidates": [
+          {
+            "value": "TAB",
+            "sourceText": "TAB Demo Maple",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    },
+    {
+      "name": {
+        "value": "SYP Demo Cedar",
+        "candidates": [
+          {
+            "value": "SYP Demo Cedar",
+            "sourceText": "SYP Demo Cedar 5 mL 1-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "5 mL 1-0-1 X 5 days",
+        "candidates": [
+          {
+            "value": "5 mL 1-0-1 X 5 days",
+            "sourceText": "SYP Demo Cedar 5 mL 1-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "",
+        "candidates": []
+      },
+      "duration": {
+        "value": "5 days",
+        "candidates": [
+          {
+            "value": "5 days",
+            "sourceText": "SYP Demo Cedar 5 mL 1-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "",
+        "candidates": []
+      },
+      "dose": {
+        "value": "5 mL",
+        "candidates": [
+          {
+            "value": "5 mL",
+            "sourceText": "5 mL 1-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "route": {
+        "value": "",
+        "candidates": []
+      },
+      "frequency": {
+        "value": "1-0-1",
+        "candidates": [
+          {
+            "value": "1-0-1",
+            "sourceText": "5 mL 1-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "SYP",
+        "candidates": [
+          {
+            "value": "SYP",
+            "sourceText": "SYP Demo Cedar",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    }
+  ],
+  "issues": [
+    {
+      "field": null,
+      "code": "notes_review",
+      "message": "Compare each medicine and its full instructions with the source, including conditional and wrapped text. Leave unstated durations blank."
+    },
+    {
+      "field": "facility",
+      "row": null,
+      "code": "conflict",
+      "message": "Conflicting facility values. Check the source."
+    }
+  ],
+  "processingMs": 1265,
+  "settings": {
+    "enhance": true,
+    "rotation": 0,
+    "layout": "detect"
+  },
+  "scope": "Printed English OCR review draft; not a treatment plan."
+}

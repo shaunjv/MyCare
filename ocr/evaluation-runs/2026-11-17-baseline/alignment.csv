@@ -1,0 +1,36 @@
+﻿file,expected_row,expected_name,extracted_row,extracted_name,similarity
+rx-07-table.png,1,TAB Demo Cedar 5 mg,1,TAB Demo Cedar 5 mg,1.0
+rx-07-table.png,2,TAB Demo Harbor 10 mg,2,TAB Demo Harbor 10 mg,1.0
+rx-07-table.png,3,TAB Demo Orchard 15 mg,3,TAB Demo Orchard 15 mg,1.0
+rx-08-table.png,1,TAB Demo Harbor 5 mg,1,TAB Demo Harbor 5 mg,1.0
+rx-08-table.png,2,TAB Demo Orchard 10 mg,2,TAB Demo Orchard 10 mg_2,0.9565
+rx-09-table.png,1,TAB Demo Orchard 5 mg,1,TAB Demo Orchard 5 mg,1.0
+rx-09-table.png,2,TAB Demo River 10 mg,2,TAB Demo River 10 mg,1.0
+rx-09-table.png,3,TAB Demo Meadow 15 mg,3,TAB Demo Meadow 15 mg,1.0
+rx-10-table.png,1,TAB Demo River 5 mg,1,TAB Demo River 5 mg,1.0
+rx-10-table.png,2,TAB Demo Meadow 10 mg,2,TAB Demo Meadow 10 mg_,0.9767
+rx-11-table.png,1,TAB Demo Meadow 5 mg,1,TAB Demo Meadow 5 mg,1.0
+rx-11-table.png,2,TAB Demo Pine 10 mg,2,TAB Demo Pine 10 mg,1.0
+rx-11-table.png,3,TAB Demo Maple 15 mg,3,TAB Demo Maple 15 mg,1.0
+rx-12-table.png,1,TAB Demo Pine 5 mg,1,TAB Demo Pine 5 mg,1.0
+rx-12-table.png,2,TAB Demo Maple 10 mg,2,TAB Demo Maple 10 mg,1.0
+rx-13-table.png,1,TAB Demo Maple 5 mg,1,TAB Demo Maple 5 mg,1.0
+rx-13-table.png,2,TAB Demo Cedar 10 mg,2,TAB Demo Cedar 10 mg,1.0
+rx-13-table.png,3,TAB Demo Harbor 15 mg,3,TAB Demo Harbor 15 mg,1.0
+rx-14-notes.png,1,TAB Demo Cedar,1,TAB Demo Cedar,1.0
+rx-14-notes.png,2,SYP Demo Harbor,2,SYP Demo Harbor,1.0
+rx-15-notes.png,1,TAB Demo Harbor,1,TAB Demo Harbor,1.0
+rx-15-notes.png,2,SYP Demo Orchard,2,SYP Demo Orchard,1.0
+rx-15-notes.png,3,TAB Demo River,3,TAB Demo River,1.0
+rx-16-notes.png,1,TAB Demo Orchard,1,TAB Demo Orchard,1.0
+rx-16-notes.png,2,SYP Demo River,2,SYP Demo River,1.0
+rx-17-notes.png,1,TAB Demo River,1,TAB Demo River,1.0
+rx-17-notes.png,2,SYP Demo Meadow,2,SYP Demo Meadow,1.0
+rx-17-notes.png,3,TAB Demo Pine,3,TAB Demo Pine,1.0
+rx-18-notes.png,1,TAB Demo Meadow,1,TAB Demo Meadow,1.0
+rx-18-notes.png,2,SYP Demo Pine,2,SYP Demo Pine,1.0
+rx-19-notes.png,1,TAB Demo Pine,1,TAB Demo Pine,1.0
+rx-19-notes.png,2,SYP Demo Maple,2,SYP Demo Maple,1.0
+rx-19-notes.png,3,TAB Demo Cedar,3,TAB Demo Cedar,1.0
+rx-20-notes.png,1,TAB Demo Maple,1,TAB Demo Maple,1.0
+rx-20-notes.png,2,SYP Demo Cedar,2,SYP Demo Cedar,1.0

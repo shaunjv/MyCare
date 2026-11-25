@@ -1,0 +1,473 @@
+{
+  "schema": "careguide-ocr-document-local-v1",
+  "documentType": "notes",
+  "status": "needs_review",
+  "confirmed": false,
+  "rawText": "FICTIONAL PRESCRIPTION / OCR EVALUATION ONLY\nOutpatient record\nPatient Name: Alex Demo Patient ID: DEMO-P017\nPrescription Date: 17 October 2026 Prescriber: Dr. Taylor Mock\nClinic: Demo Orchard Clinic Specialty: General Practice\nPrescription Reference: DEMO-RX017 Visit No: DEMO-V017\nTreatment advised\nTAB Demo River 5 mg 0-0-1 X 4 days after meals\nReview the written directions at the next visit.\nSYP Demo Meadow 5 mL 1-0-1 X 5 days\nTAB Demo Pine 15 mg 1-1-1\nFOLLOW UP ON MONDAY AT 3 PM\nADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.\nDEMO DOCUMENT 17 | NOCLINICAL USE | PAGE 1 OF 1",
+  "fields": {
+    "patient": {
+      "value": "Alex Demo",
+      "candidates": [
+        {
+          "value": "Alex Demo",
+          "sourceText": "Patient Name: Alex Demo Patient ID: DEMO-P017",
+          "confidence": 92.0
+        },
+        {
+          "value": "Alex Demo",
+          "sourceText": "Patient Name: Alex Demo",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "patient_id": {
+      "value": "DEMO-P017",
+      "candidates": [
+        {
+          "value": "DEMO-P017",
+          "sourceText": "Patient Name: Alex Demo Patient ID: DEMO-P017",
+          "confidence": 91.0
+        }
+      ]
+    },
+    "prescription_date": {
+      "value": "17 October 2026 Prescriber: Dr. Taylor Mock",
+      "candidates": [
+        {
+          "value": "17 October 2026 Prescriber: Dr. Taylor Mock",
+          "sourceText": "Prescription Date: 17 October 2026 Prescriber: Dr. Taylor Mock",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "advice": {
+      "value": "ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.",
+      "candidates": [
+        {
+          "value": "ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.",
+          "sourceText": "ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "follow_up": {
+      "value": "FOLLOW UP ON MONDAY AT 3 PM",
+      "candidates": [
+        {
+          "value": "FOLLOW UP ON MONDAY AT 3 PM",
+          "sourceText": "FOLLOW UP ON MONDAY AT 3 PM",
+          "confidence": 94.0
+        }
+      ]
+    },
+    "prescriber": {
+      "value": "",
+      "candidates": []
+    },
+    "facility": {
+      "value": "",
+      "candidates": [
+        {
+          "value": "Demo Orchard Clinic Specialty: General Practice",
+          "sourceText": "Clinic: Demo Orchard Clinic Specialty: General Practice",
+          "confidence": 96.0
+        },
+        {
+          "value": "Demo Orchard Clinic",
+          "sourceText": "Clinic: Demo Orchard Clinic",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "prescription_reference": {
+      "value": "DEMO-RX017",
+      "candidates": [
+        {
+          "value": "DEMO-RX017",
+          "sourceText": "Prescription Reference: DEMO-RX017 Visit No: DEMO-V017",
+          "confidence": 91.0
+        }
+      ]
+    },
+    "visit_reference": {
+      "value": "DEMO-V017",
+      "candidates": [
+        {
+          "value": "DEMO-V017",
+          "sourceText": "Prescription Reference: DEMO-RX017 Visit No: DEMO-V017",
+          "confidence": 91.0
+        }
+      ]
+    },
+    "specialty": {
+      "value": "General Practice",
+      "candidates": [
+        {
+          "value": "General Practice",
+          "sourceText": "Clinic: Demo Orchard Clinic Specialty: General Practice",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "age": {
+      "value": "",
+      "candidates": []
+    },
+    "sex": {
+      "value": "",
+      "candidates": []
+    },
+    "gender": {
+      "value": "",
+      "candidates": []
+    },
+    "date_of_birth": {
+      "value": "",
+      "candidates": []
+    },
+    "registration_number": {
+      "value": "",
+      "candidates": []
+    },
+    "qualification": {
+      "value": "",
+      "candidates": []
+    },
+    "prescriber_department": {
+      "value": "",
+      "candidates": []
+    },
+    "facility_department": {
+      "value": "",
+      "candidates": []
+    }
+  },
+  "medicines": [
+    {
+      "name": {
+        "value": "TAB Demo River",
+        "candidates": [
+          {
+            "value": "TAB Demo River",
+            "sourceText": "TAB Demo River 5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.",
+        "candidates": [
+          {
+            "value": "5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.",
+            "sourceText": "TAB Demo River 5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "after meals",
+        "candidates": [
+          {
+            "value": "after meals",
+            "sourceText": "TAB Demo River 5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "duration": {
+        "value": "4 days",
+        "candidates": [
+          {
+            "value": "4 days",
+            "sourceText": "TAB Demo River 5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "5 mg",
+        "candidates": [
+          {
+            "value": "5 mg",
+            "sourceText": "5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "dose": {
+        "value": "",
+        "candidates": []
+      },
+      "route": {
+        "value": "",
+        "candidates": []
+      },
+      "frequency": {
+        "value": "0-0-1",
+        "candidates": [
+          {
+            "value": "0-0-1",
+            "sourceText": "5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.",
+            "confidence": 92.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "TAB",
+        "candidates": [
+          {
+            "value": "TAB",
+            "sourceText": "TAB Demo River",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    },
+    {
+      "name": {
+        "value": "SYP Demo Meadow",
+        "candidates": [
+          {
+            "value": "SYP Demo Meadow",
+            "sourceText": "SYP Demo Meadow 5 mL 1-0-1 X 5 days",
+            "confidence": 91.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "5 mL 1-0-1 X 5 days",
+        "candidates": [
+          {
+            "value": "5 mL 1-0-1 X 5 days",
+            "sourceText": "SYP Demo Meadow 5 mL 1-0-1 X 5 days",
+            "confidence": 91.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "",
+        "candidates": []
+      },
+      "duration": {
+        "value": "5 days",
+        "candidates": [
+          {
+            "value": "5 days",
+            "sourceText": "SYP Demo Meadow 5 mL 1-0-1 X 5 days",
+            "confidence": 91.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "",
+        "candidates": []
+      },
+      "dose": {
+        "value": "5 mL",
+        "candidates": [
+          {
+            "value": "5 mL",
+            "sourceText": "5 mL 1-0-1 X 5 days",
+            "confidence": 91.0
+          }
+        ]
+      },
+      "route": {
+        "value": "",
+        "candidates": []
+      },
+      "frequency": {
+        "value": "1-0-1",
+        "candidates": [
+          {
+            "value": "1-0-1",
+            "sourceText": "5 mL 1-0-1 X 5 days",
+            "confidence": 91.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "SYP",
+        "candidates": [
+          {
+            "value": "SYP",
+            "sourceText": "SYP Demo Meadow",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    },
+    {
+      "name": {
+        "value": "TAB Demo Pine",
+        "candidates": [
+          {
+            "value": "TAB Demo Pine",
+            "sourceText": "TAB Demo Pine 15 mg 1-1-1",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "15 mg 1-1-1",
+        "candidates": [
+          {
+            "value": "15 mg 1-1-1",
+            "sourceText": "TAB Demo Pine 15 mg 1-1-1",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "",
+        "candidates": []
+      },
+      "duration": {
+        "value": "",
+        "candidates": []
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "15 mg",
+        "candidates": [
+          {
+            "value": "15 mg",
+            "sourceText": "15 mg 1-1-1",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "dose": {
+        "value": "",
+        "candidates": []
+      },
+      "route": {
+        "value": "",
+        "candidates": []
+      },
+      "frequency": {
+        "value": "1-1-1",
+        "candidates": [
+          {
+            "value": "1-1-1",
+            "sourceText": "15 mg 1-1-1",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "TAB",
+        "candidates": [
+          {
+            "value": "TAB",
+            "sourceText": "TAB Demo Pine",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    }
+  ],
+  "issues": [
+    {
+      "field": null,
+      "code": "notes_review",
+      "message": "Compare each medicine and its full instructions with the source, including conditional and wrapped text. Leave unstated durations blank."
+    },
+    {
+      "field": "facility",
+      "row": null,
+      "code": "conflict",
+      "message": "Conflicting facility values. Check the source."
+    }
+  ],
+  "processingMs": 1610,
+  "settings": {
+    "enhance": true,
+    "rotation": 0,
+    "layout": "detect"
+  },
+  "scope": "Printed English OCR review draft; not a treatment plan."
+}

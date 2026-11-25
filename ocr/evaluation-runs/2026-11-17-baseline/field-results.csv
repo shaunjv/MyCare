@@ -1,0 +1,552 @@
+﻿file,layout,area,expected_row,extracted_row,field,expected,actual,status,critical,flagged
+rx-01-single.png,single,header,,,patient,Alex Demo,Alex Demo Patient ID: DEMO-P001,incorrect,False,False
+rx-01-single.png,single,header,,,patient_id,DEMO-P001,,missing,False,False
+rx-01-single.png,single,header,,,prescription_date,01 October 2026,01 October 2026 Prescriber: Dr. Taylor Mock,incorrect,False,False
+rx-01-single.png,single,header,,,prescriber,Dr. Taylor Mock,,missing,False,False
+rx-01-single.png,single,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-01-single.png,single,header,,,facility,Demo Harbor Hospital,Demo Harbor Hospital Specialty: General Practice,incorrect,False,False
+rx-01-single.png,single,header,,,prescription_reference,DEMO-RX001,DEMO-RX001,correct,False,False
+rx-01-single.png,single,header,,,visit_reference,DEMO-V001,DEMO-V001,correct,False,False
+rx-01-single.png,single,header,,,advice,,,blank,False,False
+rx-01-single.png,single,header,,,follow_up,,,blank,False,False
+rx-01-single.png,single,header,,,product,Cedar Sample Gel,Cedar Sample Gel,correct,False,False
+rx-01-single.png,single,header,,,frequency,Twice daily,Twice daily,correct,True,False
+rx-01-single.png,single,header,,,duration,3 days,3 days,correct,True,False
+rx-01-single.png,single,header,,,strength,1%,1%,correct,True,False
+rx-01-single.png,single,header,,,dose,,,blank,True,False
+rx-01-single.png,single,header,,,route,Topical,Topical,correct,False,False
+rx-02-single.png,single,header,,,patient,Jordan Example,Jordan Example Patient ID: DEMO-P002,incorrect,False,False
+rx-02-single.png,single,header,,,patient_id,DEMO-P002,,missing,False,False
+rx-02-single.png,single,header,,,prescription_date,02 October 2026,02 October 2026 Prescriber: Dr. Casey Test,incorrect,False,False
+rx-02-single.png,single,header,,,prescriber,Dr. Casey Test,,missing,False,False
+rx-02-single.png,single,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-02-single.png,single,header,,,facility,Demo Orchard Clinic,Demo Orchard Clinic Specialty: General Practice,incorrect,False,False
+rx-02-single.png,single,header,,,prescription_reference,DEMO-RX002,DEMO-RX002,correct,False,False
+rx-02-single.png,single,header,,,visit_reference,,,blank,False,False
+rx-02-single.png,single,header,,,advice,,,blank,False,False
+rx-02-single.png,single,header,,,follow_up,,,blank,False,False
+rx-02-single.png,single,header,,,product,Harbor Demo Gel,Harbor Demo Gel,correct,False,False
+rx-02-single.png,single,header,,,frequency,Every 8 hours,Every 8 hours,correct,True,False
+rx-02-single.png,single,header,,,duration,4 days,4 days,correct,True,False
+rx-02-single.png,single,header,,,strength,,,blank,True,False
+rx-02-single.png,single,header,,,dose,,,blank,True,False
+rx-02-single.png,single,header,,,route,,,blank,False,False
+rx-03-single.png,single,header,,,patient,Morgan Sample,Morgan Sample Patient ID: DEMO-P003,incorrect,False,False
+rx-03-single.png,single,header,,,patient_id,DEMO-P003,,missing,False,False
+rx-03-single.png,single,header,,,prescription_date,03 October 2026,03 October 2026 Prescriber: Dr. Riley Fixture,incorrect,False,False
+rx-03-single.png,single,header,,,prescriber,Dr. Riley Fixture,,missing,False,False
+rx-03-single.png,single,header,,,specialty,,,blank,False,False
+rx-03-single.png,single,header,,,facility,Demo Cedar Clinic,Demo Cedar Clinic,correct,False,False
+rx-03-single.png,single,header,,,prescription_reference,DEMO-RX003,DEMO-RX003,correct,False,False
+rx-03-single.png,single,header,,,visit_reference,DEMO-V003,DEMO-V003,correct,False,False
+rx-03-single.png,single,header,,,advice,,,blank,False,False
+rx-03-single.png,single,header,,,follow_up,,,blank,False,False
+rx-03-single.png,single,header,,,product,Orchard Mock Gel,Orchard Mock Gel,correct,False,False
+rx-03-single.png,single,header,,,frequency,Once daily,Once daily,correct,True,False
+rx-03-single.png,single,header,,,duration,5 days,5 days,correct,True,False
+rx-03-single.png,single,header,,,strength,1%,1%,correct,True,False
+rx-03-single.png,single,header,,,dose,One pump,One pump,correct,True,False
+rx-03-single.png,single,header,,,route,Topical,Topical,correct,False,False
+rx-04-single.png,single,header,,,patient,Taylor Mock,Taylor Mock Patient ID: DEMO-P004,incorrect,False,False
+rx-04-single.png,single,header,,,patient_id,DEMO-P004,,missing,False,False
+rx-04-single.png,single,header,,,prescription_date,04 October 2026,04 October 2026 Prescriber: Dr. Avery Example,incorrect,False,False
+rx-04-single.png,single,header,,,prescriber,Dr. Avery Example,,missing,False,False
+rx-04-single.png,single,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-04-single.png,single,header,,,facility,Demo Harbor Hospital,Demo Harbor Hospital Specialty: General Practice,incorrect,False,False
+rx-04-single.png,single,header,,,prescription_reference,,,blank,False,False
+rx-04-single.png,single,header,,,visit_reference,,,blank,False,False
+rx-04-single.png,single,header,,,advice,,,blank,False,False
+rx-04-single.png,single,header,,,follow_up,,,blank,False,False
+rx-04-single.png,single,header,,,product,Meadow Fixture Gel,Meadow Fixture Gel,correct,False,False
+rx-04-single.png,single,header,,,frequency,Twice daily,Twice daily,correct,True,False
+rx-04-single.png,single,header,,,duration,6 days,6 days,correct,True,False
+rx-04-single.png,single,header,,,strength,,,blank,True,False
+rx-04-single.png,single,header,,,dose,,,blank,True,False
+rx-04-single.png,single,header,,,route,,,blank,False,False
+rx-05-single.png,single,header,,,patient,Casey Test,Casey Test Patient ID: DEMO-P005,incorrect,False,False
+rx-05-single.png,single,header,,,patient_id,DEMO-P005,,missing,False,False
+rx-05-single.png,single,header,,,prescription_date,05 October 2026,05 October 2026 Prescriber: Dr. Robin Demo,incorrect,False,False
+rx-05-single.png,single,header,,,prescriber,Dr. Robin Demo,,missing,False,False
+rx-05-single.png,single,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-05-single.png,single,header,,,facility,Demo Orchard Clinic,Demo Orchard Clinic Specialty: General Practice,incorrect,False,False
+rx-05-single.png,single,header,,,prescription_reference,DEMO-RX005,DEMO-RX005,correct,False,False
+rx-05-single.png,single,header,,,visit_reference,DEMO-V005,DEMO-V005,correct,False,False
+rx-05-single.png,single,header,,,advice,,,blank,False,False
+rx-05-single.png,single,header,,,follow_up,,,blank,False,False
+rx-05-single.png,single,header,,,product,River Example Gel,River Example Gel,correct,False,False
+rx-05-single.png,single,header,,,frequency,Every 8 hours,Every 8 hours,correct,True,False
+rx-05-single.png,single,header,,,duration,7 days,7 days,correct,True,False
+rx-05-single.png,single,header,,,strength,1%,1%,correct,True,False
+rx-05-single.png,single,header,,,dose,,,blank,True,False
+rx-05-single.png,single,header,,,route,Topical,Topical,correct,False,False
+rx-06-single.png,single,header,,,patient,Riley Fixture,Riley Fixture Patient ID: DEMO-P006,incorrect,False,False
+rx-06-single.png,single,header,,,patient_id,DEMO-P006,,missing,False,False
+rx-06-single.png,single,header,,,prescription_date,06 October 2026,06 October 2026 Prescriber: Dr. Alex Demo,incorrect,False,False
+rx-06-single.png,single,header,,,prescriber,Dr. Alex Demo,,missing,False,False
+rx-06-single.png,single,header,,,specialty,,,blank,False,False
+rx-06-single.png,single,header,,,facility,Demo Cedar Clinic,Demo Cedar Clinic,correct,False,False
+rx-06-single.png,single,header,,,prescription_reference,DEMO-RX006,DEMO-RX006,correct,False,False
+rx-06-single.png,single,header,,,visit_reference,,,blank,False,False
+rx-06-single.png,single,header,,,advice,,,blank,False,False
+rx-06-single.png,single,header,,,follow_up,,,blank,False,False
+rx-06-single.png,single,header,,,product,Pine Test Gel,Pine Test Gel,correct,False,False
+rx-06-single.png,single,header,,,frequency,Once daily,Once daily,correct,True,False
+rx-06-single.png,single,header,,,duration,8 days,8 days,correct,True,False
+rx-06-single.png,single,header,,,strength,,,blank,True,False
+rx-06-single.png,single,header,,,dose,One pump,One pump,correct,True,False
+rx-06-single.png,single,header,,,route,,,blank,False,False
+rx-07-table.png,table,header,,,patient,Avery Example,Avery Example,correct,False,False
+rx-07-table.png,table,header,,,patient_id,DEMO-P007,DEMO-P007,correct,False,False
+rx-07-table.png,table,header,,,prescription_date,07 October 2026,07 October 2026 Prescriber: Dr. Jordan Example,incorrect,False,False
+rx-07-table.png,table,header,,,prescriber,Dr. Jordan Example,,missing,False,False
+rx-07-table.png,table,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-07-table.png,table,header,,,facility,Demo Harbor Hospital,,missing,False,True
+rx-07-table.png,table,header,,,prescription_reference,DEMO-RX007,DEMO-RX007,correct,False,False
+rx-07-table.png,table,header,,,visit_reference,DEMO-V007,DEMO-V007,correct,False,False
+rx-07-table.png,table,header,,,advice,Bring this mock document to review.,Bring this mock document to review.,correct,False,False
+rx-07-table.png,table,header,,,follow_up,28-10-2026,28-10-2026,correct,False,False
+rx-07-table.png,table,medicine,1,1,name,TAB Demo Cedar 5 mg,TAB Demo Cedar 5 mg,correct,False,False
+rx-07-table.png,table,medicine,1,1,dosage,1 tablet orally twice daily (after meals),1 tablet orally twice daily (after meals),correct,False,False
+rx-07-table.png,table,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-07-table.png,table,medicine,1,1,dose,1 tablet,1 tablet,correct,True,False
+rx-07-table.png,table,medicine,1,1,route,orally,orally,correct,False,False
+rx-07-table.png,table,medicine,1,1,frequency,twice daily,twice daily,correct,True,False
+rx-07-table.png,table,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-07-table.png,table,medicine,1,1,duration,6 days,6 days,correct,True,False
+rx-07-table.png,table,medicine,1,1,quantity,10 tablets,10 tablets,correct,False,False
+rx-07-table.png,table,medicine,2,2,name,TAB Demo Harbor 10 mg,TAB Demo Harbor 10 mg,correct,False,False
+rx-07-table.png,table,medicine,2,2,dosage,2 tablets orally every 8 hours,2 tablets orally every 8 hours,correct,False,False
+rx-07-table.png,table,medicine,2,2,strength,10 mg,10 mg,correct,True,False
+rx-07-table.png,table,medicine,2,2,dose,2 tablets,2 tablets,correct,True,False
+rx-07-table.png,table,medicine,2,2,route,orally,orally,correct,False,False
+rx-07-table.png,table,medicine,2,2,frequency,every 8 hours,every 8 hours,correct,True,False
+rx-07-table.png,table,medicine,2,2,food_timing,,,blank,False,False
+rx-07-table.png,table,medicine,2,2,duration,7 days,7 days,correct,True,False
+rx-07-table.png,table,medicine,2,2,quantity,,,blank,False,False
+rx-07-table.png,table,medicine,3,3,name,TAB Demo Orchard 15 mg,TAB Demo Orchard 15 mg,correct,False,False
+rx-07-table.png,table,medicine,3,3,dosage,3 tablets orally once daily (after meals),3 tablets orally once daily (after meals),correct,False,False
+rx-07-table.png,table,medicine,3,3,strength,15 mg,15 mg,correct,True,False
+rx-07-table.png,table,medicine,3,3,dose,3 tablets,3 tablets,correct,True,False
+rx-07-table.png,table,medicine,3,3,route,orally,orally,correct,False,False
+rx-07-table.png,table,medicine,3,3,frequency,once daily,once daily,correct,True,False
+rx-07-table.png,table,medicine,3,3,food_timing,after meals,after meals,correct,False,False
+rx-07-table.png,table,medicine,3,3,duration,8 days,8 days,correct,True,False
+rx-07-table.png,table,medicine,3,3,quantity,,,blank,False,False
+rx-08-table.png,table,header,,,patient,Robin Demo,Robin Demo,correct,False,False
+rx-08-table.png,table,header,,,patient_id,DEMO-P008,DEMO-P008,correct,False,False
+rx-08-table.png,table,header,,,prescription_date,08 October 2026,08 October 2026 Prescriber: Dr. Morgan Sample,incorrect,False,False
+rx-08-table.png,table,header,,,prescriber,Dr. Morgan Sample,,missing,False,False
+rx-08-table.png,table,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-08-table.png,table,header,,,facility,Demo Orchard Clinic,,missing,False,True
+rx-08-table.png,table,header,,,prescription_reference,,,blank,False,False
+rx-08-table.png,table,header,,,visit_reference,,,blank,False,False
+rx-08-table.png,table,header,,,advice,,,blank,False,False
+rx-08-table.png,table,header,,,follow_up,,,blank,False,False
+rx-08-table.png,table,medicine,1,1,name,TAB Demo Harbor 5 mg,TAB Demo Harbor 5 mg,correct,False,False
+rx-08-table.png,table,medicine,1,1,dosage,1 tablet orally every 8 hours,1 tablet orally every 8 hours,correct,False,False
+rx-08-table.png,table,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-08-table.png,table,medicine,1,1,dose,1 tablet,1 tablet,correct,True,False
+rx-08-table.png,table,medicine,1,1,route,orally,orally,correct,False,False
+rx-08-table.png,table,medicine,1,1,frequency,every 8 hours,every 8 hours,correct,True,False
+rx-08-table.png,table,medicine,1,1,food_timing,,,blank,False,False
+rx-08-table.png,table,medicine,1,1,duration,3 days,3 days,correct,True,False
+rx-08-table.png,table,medicine,1,1,quantity,10 tablets,10 tablets,correct,False,False
+rx-08-table.png,table,medicine,2,2,name,TAB Demo Orchard 10 mg,TAB Demo Orchard 10 mg_2,incorrect,False,True
+rx-08-table.png,table,medicine,2,2,dosage,2 tablets orally once daily (after meals),tablets orally once daily (after meals),incorrect,False,False
+rx-08-table.png,table,medicine,2,2,strength,10 mg,,missing,True,False
+rx-08-table.png,table,medicine,2,2,dose,2 tablets,,missing,True,False
+rx-08-table.png,table,medicine,2,2,route,orally,orally,correct,False,False
+rx-08-table.png,table,medicine,2,2,frequency,once daily,once daily,correct,True,False
+rx-08-table.png,table,medicine,2,2,food_timing,after meals,after meals,correct,False,False
+rx-08-table.png,table,medicine,2,2,duration,4 days,4 days,correct,True,False
+rx-08-table.png,table,medicine,2,2,quantity,,,blank,False,False
+rx-09-table.png,table,header,,,patient,Alex Demo,Alex Demo,correct,False,False
+rx-09-table.png,table,header,,,patient_id,DEMO-P009,DEMO-P009,correct,False,False
+rx-09-table.png,table,header,,,prescription_date,09 October 2026,09 October 2026 Prescriber: Dr. Taylor Mock,incorrect,False,False
+rx-09-table.png,table,header,,,prescriber,Dr. Taylor Mock,,missing,False,False
+rx-09-table.png,table,header,,,specialty,,,blank,False,False
+rx-09-table.png,table,header,,,facility,Demo Cedar Clinic,Demo Cedar Clinic,correct,False,False
+rx-09-table.png,table,header,,,prescription_reference,DEMO-RX009,DEMO-RX009,correct,False,False
+rx-09-table.png,table,header,,,visit_reference,DEMO-V009,DEMO-V009,correct,False,False
+rx-09-table.png,table,header,,,advice,Bring this mock document to review.,Bring this mock document to review.,correct,False,False
+rx-09-table.png,table,header,,,follow_up,28-10-2026,28-10-2026,correct,False,False
+rx-09-table.png,table,medicine,1,1,name,TAB Demo Orchard 5 mg,TAB Demo Orchard 5 mg,correct,False,False
+rx-09-table.png,table,medicine,1,1,dosage,1 tablet orally once daily (after meals),1 tablet orally once daily (after meals),correct,False,False
+rx-09-table.png,table,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-09-table.png,table,medicine,1,1,dose,1 tablet,1 tablet,correct,True,False
+rx-09-table.png,table,medicine,1,1,route,orally,orally,correct,False,False
+rx-09-table.png,table,medicine,1,1,frequency,once daily,once daily,correct,True,False
+rx-09-table.png,table,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-09-table.png,table,medicine,1,1,duration,4 days,4 days,correct,True,False
+rx-09-table.png,table,medicine,1,1,quantity,10 tablets,10 tablets,correct,False,False
+rx-09-table.png,table,medicine,2,2,name,TAB Demo River 10 mg,TAB Demo River 10 mg,correct,False,False
+rx-09-table.png,table,medicine,2,2,dosage,2 tablets orally twice daily,2 tablets orally twice daily,correct,False,False
+rx-09-table.png,table,medicine,2,2,strength,10 mg,10 mg,correct,True,False
+rx-09-table.png,table,medicine,2,2,dose,2 tablets,2 tablets,correct,True,False
+rx-09-table.png,table,medicine,2,2,route,orally,orally,correct,False,False
+rx-09-table.png,table,medicine,2,2,frequency,twice daily,twice daily,correct,True,False
+rx-09-table.png,table,medicine,2,2,food_timing,,,blank,False,False
+rx-09-table.png,table,medicine,2,2,duration,5 days,5 days,correct,True,False
+rx-09-table.png,table,medicine,2,2,quantity,,,blank,False,False
+rx-09-table.png,table,medicine,3,3,name,TAB Demo Meadow 15 mg,TAB Demo Meadow 15 mg,correct,False,False
+rx-09-table.png,table,medicine,3,3,dosage,3 tablets orally every 8 hours (after meals),3 tablets orally every 8 hours (after meals),correct,False,False
+rx-09-table.png,table,medicine,3,3,strength,15 mg,15 mg,correct,True,False
+rx-09-table.png,table,medicine,3,3,dose,3 tablets,3 tablets,correct,True,False
+rx-09-table.png,table,medicine,3,3,route,orally,orally,correct,False,False
+rx-09-table.png,table,medicine,3,3,frequency,every 8 hours,every 8 hours,correct,True,False
+rx-09-table.png,table,medicine,3,3,food_timing,after meals,after meals,correct,False,False
+rx-09-table.png,table,medicine,3,3,duration,6 days,6 days,correct,True,False
+rx-09-table.png,table,medicine,3,3,quantity,,,blank,False,False
+rx-10-table.png,table,header,,,patient,Jordan Example,Jordan Example,correct,False,False
+rx-10-table.png,table,header,,,patient_id,DEMO-P010,DEMO-P010,correct,False,False
+rx-10-table.png,table,header,,,prescription_date,10 October 2026,10 October 2026 Prescriber: Dr. Casey Test,incorrect,False,False
+rx-10-table.png,table,header,,,prescriber,Dr. Casey Test,,missing,False,False
+rx-10-table.png,table,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-10-table.png,table,header,,,facility,Demo Harbor Hospital,,missing,False,True
+rx-10-table.png,table,header,,,prescription_reference,DEMO-RX010,DEMO-RX010,correct,False,False
+rx-10-table.png,table,header,,,visit_reference,,,blank,False,False
+rx-10-table.png,table,header,,,advice,,,blank,False,False
+rx-10-table.png,table,header,,,follow_up,,,blank,False,False
+rx-10-table.png,table,medicine,1,1,name,TAB Demo River 5 mg,TAB Demo River 5 mg,correct,False,False
+rx-10-table.png,table,medicine,1,1,dosage,1 tablet orally twice daily,1 tablet orally twice daily,correct,False,False
+rx-10-table.png,table,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-10-table.png,table,medicine,1,1,dose,1 tablet,1 tablet,correct,True,False
+rx-10-table.png,table,medicine,1,1,route,orally,orally,correct,False,False
+rx-10-table.png,table,medicine,1,1,frequency,twice daily,twice daily,correct,True,False
+rx-10-table.png,table,medicine,1,1,food_timing,,,blank,False,False
+rx-10-table.png,table,medicine,1,1,duration,5 days,5 days,correct,True,False
+rx-10-table.png,table,medicine,1,1,quantity,10 tablets,10 tablets,correct,False,False
+rx-10-table.png,table,medicine,2,2,name,TAB Demo Meadow 10 mg,TAB Demo Meadow 10 mg_,incorrect,False,False
+rx-10-table.png,table,medicine,2,2,dosage,2 tablets orally every 8 hours (after meals),2 tablets orally every 8 hours (after meals),correct,False,False
+rx-10-table.png,table,medicine,2,2,strength,10 mg,,missing,True,False
+rx-10-table.png,table,medicine,2,2,dose,2 tablets,2 tablets,correct,True,False
+rx-10-table.png,table,medicine,2,2,route,orally,orally,correct,False,False
+rx-10-table.png,table,medicine,2,2,frequency,every 8 hours,every 8 hours,correct,True,False
+rx-10-table.png,table,medicine,2,2,food_timing,after meals,after meals,correct,False,False
+rx-10-table.png,table,medicine,2,2,duration,6 days,6 days,correct,True,False
+rx-10-table.png,table,medicine,2,2,quantity,,,blank,False,False
+rx-11-table.png,table,header,,,patient,Morgan Sample,Morgan Sample,correct,False,False
+rx-11-table.png,table,header,,,patient_id,DEMO-P011,DEMO-P011,correct,False,False
+rx-11-table.png,table,header,,,prescription_date,11 October 2026,11 October 2026 Prescriber: Dr. Riley Fixture,incorrect,False,False
+rx-11-table.png,table,header,,,prescriber,Dr. Riley Fixture,,missing,False,False
+rx-11-table.png,table,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-11-table.png,table,header,,,facility,Demo Orchard Clinic,,missing,False,True
+rx-11-table.png,table,header,,,prescription_reference,DEMO-RX011,DEMO-RX011,correct,False,False
+rx-11-table.png,table,header,,,visit_reference,DEMO-V011,DEMO-V011,correct,False,False
+rx-11-table.png,table,header,,,advice,Bring this mock document to review.,Bring this mock document to review.,correct,False,False
+rx-11-table.png,table,header,,,follow_up,28-10-2026,28-10-2026,correct,False,False
+rx-11-table.png,table,medicine,1,1,name,TAB Demo Meadow 5 mg,TAB Demo Meadow 5 mg,correct,False,False
+rx-11-table.png,table,medicine,1,1,dosage,1 tablet orally every 8 hours (after meals),1 tablet orally every 8 hours (after meals),correct,False,False
+rx-11-table.png,table,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-11-table.png,table,medicine,1,1,dose,1 tablet,1 tablet,correct,True,False
+rx-11-table.png,table,medicine,1,1,route,orally,orally,correct,False,False
+rx-11-table.png,table,medicine,1,1,frequency,every 8 hours,every 8 hours,correct,True,False
+rx-11-table.png,table,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-11-table.png,table,medicine,1,1,duration,6 days,6 days,correct,True,False
+rx-11-table.png,table,medicine,1,1,quantity,10 tablets,10 tablets,correct,False,False
+rx-11-table.png,table,medicine,2,2,name,TAB Demo Pine 10 mg,TAB Demo Pine 10 mg,correct,False,False
+rx-11-table.png,table,medicine,2,2,dosage,2 tablets orally once daily,2 tablets orally once daily,correct,False,False
+rx-11-table.png,table,medicine,2,2,strength,10 mg,10 mg,correct,True,False
+rx-11-table.png,table,medicine,2,2,dose,2 tablets,2 tablets,correct,True,False
+rx-11-table.png,table,medicine,2,2,route,orally,orally,correct,False,False
+rx-11-table.png,table,medicine,2,2,frequency,once daily,once daily,correct,True,False
+rx-11-table.png,table,medicine,2,2,food_timing,,,blank,False,False
+rx-11-table.png,table,medicine,2,2,duration,7 days,7 days,correct,True,False
+rx-11-table.png,table,medicine,2,2,quantity,,,blank,False,False
+rx-11-table.png,table,medicine,3,3,name,TAB Demo Maple 15 mg,TAB Demo Maple 15 mg,correct,False,False
+rx-11-table.png,table,medicine,3,3,dosage,3 tablets orally twice daily (after meals),3 tablets orally twice daily (after meals),correct,False,False
+rx-11-table.png,table,medicine,3,3,strength,15 mg,15 mg,correct,True,False
+rx-11-table.png,table,medicine,3,3,dose,3 tablets,3 tablets,correct,True,False
+rx-11-table.png,table,medicine,3,3,route,orally,orally,correct,False,False
+rx-11-table.png,table,medicine,3,3,frequency,twice daily,twice daily,correct,True,False
+rx-11-table.png,table,medicine,3,3,food_timing,after meals,after meals,correct,False,False
+rx-11-table.png,table,medicine,3,3,duration,8 days,8 days,correct,True,False
+rx-11-table.png,table,medicine,3,3,quantity,,,blank,False,False
+rx-12-table.png,table,header,,,patient,Taylor Mock,Taylor Mock,correct,False,False
+rx-12-table.png,table,header,,,patient_id,DEMO-P012,DEMO-P012,correct,False,False
+rx-12-table.png,table,header,,,prescription_date,12 October 2026,12 October 2026 Prescriber: Dr. Avery Example,incorrect,False,False
+rx-12-table.png,table,header,,,prescriber,Dr. Avery Example,,missing,False,False
+rx-12-table.png,table,header,,,specialty,,,blank,False,False
+rx-12-table.png,table,header,,,facility,Demo Cedar Clinic,Demo Cedar Clinic,correct,False,False
+rx-12-table.png,table,header,,,prescription_reference,,,blank,False,False
+rx-12-table.png,table,header,,,visit_reference,,,blank,False,False
+rx-12-table.png,table,header,,,advice,,,blank,False,False
+rx-12-table.png,table,header,,,follow_up,,,blank,False,False
+rx-12-table.png,table,medicine,1,1,name,TAB Demo Pine 5 mg,TAB Demo Pine 5 mg,correct,False,False
+rx-12-table.png,table,medicine,1,1,dosage,1 tablet orally once daily,1 tablet orally once daily,correct,False,False
+rx-12-table.png,table,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-12-table.png,table,medicine,1,1,dose,1 tablet,1 tablet,correct,True,False
+rx-12-table.png,table,medicine,1,1,route,orally,orally,correct,False,False
+rx-12-table.png,table,medicine,1,1,frequency,once daily,once daily,correct,True,False
+rx-12-table.png,table,medicine,1,1,food_timing,,,blank,False,False
+rx-12-table.png,table,medicine,1,1,duration,3 days,3 days,correct,True,False
+rx-12-table.png,table,medicine,1,1,quantity,10 tablets,10 tablets,correct,False,False
+rx-12-table.png,table,medicine,2,2,name,TAB Demo Maple 10 mg,TAB Demo Maple 10 mg,correct,False,False
+rx-12-table.png,table,medicine,2,2,dosage,2 tablets orally twice daily (after meals),2 tablets orally twice daily (after meals),correct,False,False
+rx-12-table.png,table,medicine,2,2,strength,10 mg,10 mg,correct,True,False
+rx-12-table.png,table,medicine,2,2,dose,2 tablets,2 tablets,correct,True,False
+rx-12-table.png,table,medicine,2,2,route,orally,orally,correct,False,False
+rx-12-table.png,table,medicine,2,2,frequency,twice daily,twice daily,correct,True,False
+rx-12-table.png,table,medicine,2,2,food_timing,after meals,after meals,correct,False,False
+rx-12-table.png,table,medicine,2,2,duration,4 days,4 days,correct,True,False
+rx-12-table.png,table,medicine,2,2,quantity,,,blank,False,False
+rx-13-table.png,table,header,,,patient,Casey Test,Casey Test,correct,False,False
+rx-13-table.png,table,header,,,patient_id,DEMO-P013,DEMO-P013,correct,False,False
+rx-13-table.png,table,header,,,prescription_date,13 October 2026,13 October 2026 Prescriber: Dr. Robin Demo,incorrect,False,False
+rx-13-table.png,table,header,,,prescriber,Dr. Robin Demo,,missing,False,False
+rx-13-table.png,table,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-13-table.png,table,header,,,facility,Demo Harbor Hospital,,missing,False,True
+rx-13-table.png,table,header,,,prescription_reference,DEMO-RX013,DEMO-RX013,correct,False,False
+rx-13-table.png,table,header,,,visit_reference,DEMO-V013,DEMO-V013,correct,False,False
+rx-13-table.png,table,header,,,advice,Bring this mock document to review.,Bring this mock document to review.,correct,False,False
+rx-13-table.png,table,header,,,follow_up,28-10-2026,28-10-2026,correct,False,False
+rx-13-table.png,table,medicine,1,1,name,TAB Demo Maple 5 mg,TAB Demo Maple 5 mg,correct,False,False
+rx-13-table.png,table,medicine,1,1,dosage,1 tablet orally twice daily (after meals),1 tablet orally twice daily (after meals),correct,False,False
+rx-13-table.png,table,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-13-table.png,table,medicine,1,1,dose,1 tablet,1 tablet,correct,True,False
+rx-13-table.png,table,medicine,1,1,route,orally,orally,correct,False,False
+rx-13-table.png,table,medicine,1,1,frequency,twice daily,twice daily,correct,True,False
+rx-13-table.png,table,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-13-table.png,table,medicine,1,1,duration,4 days,4 days,correct,True,False
+rx-13-table.png,table,medicine,1,1,quantity,10 tablets,10 tablets,correct,False,False
+rx-13-table.png,table,medicine,2,2,name,TAB Demo Cedar 10 mg,TAB Demo Cedar 10 mg,correct,False,False
+rx-13-table.png,table,medicine,2,2,dosage,2 tablets orally every 8 hours,2 tablets orally every 8 hours,correct,False,False
+rx-13-table.png,table,medicine,2,2,strength,10 mg,10 mg,correct,True,False
+rx-13-table.png,table,medicine,2,2,dose,2 tablets,2 tablets,correct,True,False
+rx-13-table.png,table,medicine,2,2,route,orally,orally,correct,False,False
+rx-13-table.png,table,medicine,2,2,frequency,every 8 hours,every 8 hours,correct,True,False
+rx-13-table.png,table,medicine,2,2,food_timing,,,blank,False,False
+rx-13-table.png,table,medicine,2,2,duration,5 days,5 days,correct,True,False
+rx-13-table.png,table,medicine,2,2,quantity,,,blank,False,False
+rx-13-table.png,table,medicine,3,3,name,TAB Demo Harbor 15 mg,TAB Demo Harbor 15 mg,correct,False,False
+rx-13-table.png,table,medicine,3,3,dosage,3 tablets orally once daily (after meals),3 tablets orally once daily (after meals),correct,False,False
+rx-13-table.png,table,medicine,3,3,strength,15 mg,15 mg,correct,True,False
+rx-13-table.png,table,medicine,3,3,dose,3 tablets,3 tablets,correct,True,False
+rx-13-table.png,table,medicine,3,3,route,orally,orally,correct,False,False
+rx-13-table.png,table,medicine,3,3,frequency,once daily,once daily,correct,True,False
+rx-13-table.png,table,medicine,3,3,food_timing,after meals,after meals,correct,False,False
+rx-13-table.png,table,medicine,3,3,duration,6 days,6 days,correct,True,False
+rx-13-table.png,table,medicine,3,3,quantity,,,blank,False,False
+rx-14-notes.png,notes,header,,,patient,Riley Fixture,Riley Fixture,correct,False,False
+rx-14-notes.png,notes,header,,,patient_id,DEMO-P014,DEMO-P014,correct,False,False
+rx-14-notes.png,notes,header,,,prescription_date,14 October 2026,14 October 2026 Prescriber: Dr. Alex Demo,incorrect,False,False
+rx-14-notes.png,notes,header,,,prescriber,Dr. Alex Demo,,missing,False,False
+rx-14-notes.png,notes,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-14-notes.png,notes,header,,,facility,Demo Orchard Clinic,,missing,False,True
+rx-14-notes.png,notes,header,,,prescription_reference,DEMO-RX014,DEMO-RX014,correct,False,False
+rx-14-notes.png,notes,header,,,visit_reference,,,blank,False,False
+rx-14-notes.png,notes,header,,,advice,,,blank,False,False
+rx-14-notes.png,notes,header,,,follow_up,Review after 2 weeks,Review after 2 weeks,correct,False,False
+rx-14-notes.png,notes,medicine,1,1,name,TAB Demo Cedar,TAB Demo Cedar,correct,False,False
+rx-14-notes.png,notes,medicine,1,1,dosage,5 mg 0-0-1 X 4 days after meals,5 mg 0-0-1 X 4 days after meals,correct,False,False
+rx-14-notes.png,notes,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-14-notes.png,notes,medicine,1,1,dose,,,blank,True,False
+rx-14-notes.png,notes,medicine,1,1,route,,,blank,False,False
+rx-14-notes.png,notes,medicine,1,1,frequency,0-0-1,0-0-1,correct,True,False
+rx-14-notes.png,notes,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-14-notes.png,notes,medicine,1,1,duration,4 days,4 days,correct,True,False
+rx-14-notes.png,notes,medicine,1,1,quantity,,,blank,False,False
+rx-14-notes.png,notes,medicine,2,2,name,SYP Demo Harbor,SYP Demo Harbor,correct,False,False
+rx-14-notes.png,notes,medicine,2,2,dosage,5 mL 1-0-1 X 5 days,5 mL 1-0-1 X 5 days,correct,False,False
+rx-14-notes.png,notes,medicine,2,2,strength,,,blank,True,False
+rx-14-notes.png,notes,medicine,2,2,dose,5 mL,5 mL,correct,True,False
+rx-14-notes.png,notes,medicine,2,2,route,,,blank,False,False
+rx-14-notes.png,notes,medicine,2,2,frequency,1-0-1,1-0-1,correct,True,False
+rx-14-notes.png,notes,medicine,2,2,food_timing,,,blank,False,False
+rx-14-notes.png,notes,medicine,2,2,duration,5 days,5 days,correct,True,False
+rx-14-notes.png,notes,medicine,2,2,quantity,,,blank,False,False
+rx-15-notes.png,notes,header,,,patient,Avery Example,Avery Example,correct,False,False
+rx-15-notes.png,notes,header,,,patient_id,DEMO-P015,DEMO-P015,correct,False,False
+rx-15-notes.png,notes,header,,,prescription_date,15 October 2026,15 October 2026 Prescriber: Dr. Jordan Example,incorrect,False,False
+rx-15-notes.png,notes,header,,,prescriber,Dr. Jordan Example,,missing,False,False
+rx-15-notes.png,notes,header,,,specialty,,,blank,False,False
+rx-15-notes.png,notes,header,,,facility,Demo Cedar Clinic,Demo Cedar Clinic,correct,False,False
+rx-15-notes.png,notes,header,,,prescription_reference,DEMO-RX015,DEMO-RX015,correct,False,False
+rx-15-notes.png,notes,header,,,visit_reference,DEMO-V015,DEMO-VO15,incorrect,False,False
+rx-15-notes.png,notes,header,,,advice,ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.,ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.,correct,False,False
+rx-15-notes.png,notes,header,,,follow_up,FOLLOW UP ON MONDAY AT 3 PM,FOLLOW UP ON MONDAY AT 3 PM,correct,False,False
+rx-15-notes.png,notes,medicine,1,1,name,TAB Demo Harbor,TAB Demo Harbor,correct,False,False
+rx-15-notes.png,notes,medicine,1,1,dosage,5 mg 1-0-1 X 4 days after meals Review the written directions at the next visit.,5 mg 1-0-1 X 4 days after meals Review the written directions at the next visit.,correct,False,False
+rx-15-notes.png,notes,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-15-notes.png,notes,medicine,1,1,dose,,,blank,True,False
+rx-15-notes.png,notes,medicine,1,1,route,,,blank,False,False
+rx-15-notes.png,notes,medicine,1,1,frequency,1-0-1,1-0-1,correct,True,False
+rx-15-notes.png,notes,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-15-notes.png,notes,medicine,1,1,duration,4 days,4 days,correct,True,False
+rx-15-notes.png,notes,medicine,1,1,quantity,,,blank,False,False
+rx-15-notes.png,notes,medicine,2,2,name,SYP Demo Orchard,SYP Demo Orchard,correct,False,False
+rx-15-notes.png,notes,medicine,2,2,dosage,5 mL 1-1-1 X 5 days,5 mL 1-1-1 X 5 days,correct,False,False
+rx-15-notes.png,notes,medicine,2,2,strength,,,blank,True,False
+rx-15-notes.png,notes,medicine,2,2,dose,5 mL,5 mL,correct,True,False
+rx-15-notes.png,notes,medicine,2,2,route,,,blank,False,False
+rx-15-notes.png,notes,medicine,2,2,frequency,1-1-1,1-1-1,correct,True,False
+rx-15-notes.png,notes,medicine,2,2,food_timing,,,blank,False,False
+rx-15-notes.png,notes,medicine,2,2,duration,5 days,5 days,correct,True,False
+rx-15-notes.png,notes,medicine,2,2,quantity,,,blank,False,False
+rx-15-notes.png,notes,medicine,3,3,name,TAB Demo River,TAB Demo River,correct,False,False
+rx-15-notes.png,notes,medicine,3,3,dosage,15 mg 0-0-1,15 mg 0-0-1,correct,False,False
+rx-15-notes.png,notes,medicine,3,3,strength,15 mg,15 mg,correct,True,False
+rx-15-notes.png,notes,medicine,3,3,dose,,,blank,True,False
+rx-15-notes.png,notes,medicine,3,3,route,,,blank,False,False
+rx-15-notes.png,notes,medicine,3,3,frequency,0-0-1,0-0-1,correct,True,False
+rx-15-notes.png,notes,medicine,3,3,food_timing,,,blank,False,False
+rx-15-notes.png,notes,medicine,3,3,duration,,,blank,True,False
+rx-15-notes.png,notes,medicine,3,3,quantity,,,blank,False,False
+rx-16-notes.png,notes,header,,,patient,Robin Demo,Robin Demo,correct,False,False
+rx-16-notes.png,notes,header,,,patient_id,DEMO-P016,DEMO-P016,correct,False,False
+rx-16-notes.png,notes,header,,,prescription_date,16 October 2026,16 October 2026 Prescriber: Dr. Morgan Sample,incorrect,False,False
+rx-16-notes.png,notes,header,,,prescriber,Dr. Morgan Sample,,missing,False,False
+rx-16-notes.png,notes,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-16-notes.png,notes,header,,,facility,Demo Harbor Hospital,,missing,False,True
+rx-16-notes.png,notes,header,,,prescription_reference,,,blank,False,False
+rx-16-notes.png,notes,header,,,visit_reference,,,blank,False,False
+rx-16-notes.png,notes,header,,,advice,,,blank,False,False
+rx-16-notes.png,notes,header,,,follow_up,Review after 2 weeks,Review after 2 weeks,correct,False,False
+rx-16-notes.png,notes,medicine,1,1,name,TAB Demo Orchard,TAB Demo Orchard,correct,False,False
+rx-16-notes.png,notes,medicine,1,1,dosage,5 mg 1-1-1 X 4 days after meals,5 mg 1-1-1 X 4 days after meals,correct,False,False
+rx-16-notes.png,notes,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-16-notes.png,notes,medicine,1,1,dose,,,blank,True,False
+rx-16-notes.png,notes,medicine,1,1,route,,,blank,False,False
+rx-16-notes.png,notes,medicine,1,1,frequency,1-1-1,1-1-1,correct,True,False
+rx-16-notes.png,notes,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-16-notes.png,notes,medicine,1,1,duration,4 days,4 days,correct,True,False
+rx-16-notes.png,notes,medicine,1,1,quantity,,,blank,False,False
+rx-16-notes.png,notes,medicine,2,2,name,SYP Demo River,SYP Demo River,correct,False,False
+rx-16-notes.png,notes,medicine,2,2,dosage,5 mL 0-0-1 X 5 days,5 mL 0-0-1 X 5 days,correct,False,False
+rx-16-notes.png,notes,medicine,2,2,strength,,,blank,True,False
+rx-16-notes.png,notes,medicine,2,2,dose,5 mL,5 mL,correct,True,False
+rx-16-notes.png,notes,medicine,2,2,route,,,blank,False,False
+rx-16-notes.png,notes,medicine,2,2,frequency,0-0-1,0-0-1,correct,True,False
+rx-16-notes.png,notes,medicine,2,2,food_timing,,,blank,False,False
+rx-16-notes.png,notes,medicine,2,2,duration,5 days,5 days,correct,True,False
+rx-16-notes.png,notes,medicine,2,2,quantity,,,blank,False,False
+rx-17-notes.png,notes,header,,,patient,Alex Demo,Alex Demo,correct,False,False
+rx-17-notes.png,notes,header,,,patient_id,DEMO-P017,DEMO-P017,correct,False,False
+rx-17-notes.png,notes,header,,,prescription_date,17 October 2026,17 October 2026 Prescriber: Dr. Taylor Mock,incorrect,False,False
+rx-17-notes.png,notes,header,,,prescriber,Dr. Taylor Mock,,missing,False,False
+rx-17-notes.png,notes,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-17-notes.png,notes,header,,,facility,Demo Orchard Clinic,,missing,False,True
+rx-17-notes.png,notes,header,,,prescription_reference,DEMO-RX017,DEMO-RX017,correct,False,False
+rx-17-notes.png,notes,header,,,visit_reference,DEMO-V017,DEMO-V017,correct,False,False
+rx-17-notes.png,notes,header,,,advice,ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.,ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.,correct,False,False
+rx-17-notes.png,notes,header,,,follow_up,FOLLOW UP ON MONDAY AT 3 PM,FOLLOW UP ON MONDAY AT 3 PM,correct,False,False
+rx-17-notes.png,notes,medicine,1,1,name,TAB Demo River,TAB Demo River,correct,False,False
+rx-17-notes.png,notes,medicine,1,1,dosage,5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.,5 mg 0-0-1 X 4 days after meals Review the written directions at the next visit.,correct,False,False
+rx-17-notes.png,notes,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-17-notes.png,notes,medicine,1,1,dose,,,blank,True,False
+rx-17-notes.png,notes,medicine,1,1,route,,,blank,False,False
+rx-17-notes.png,notes,medicine,1,1,frequency,0-0-1,0-0-1,correct,True,False
+rx-17-notes.png,notes,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-17-notes.png,notes,medicine,1,1,duration,4 days,4 days,correct,True,False
+rx-17-notes.png,notes,medicine,1,1,quantity,,,blank,False,False
+rx-17-notes.png,notes,medicine,2,2,name,SYP Demo Meadow,SYP Demo Meadow,correct,False,False
+rx-17-notes.png,notes,medicine,2,2,dosage,5 mL 1-0-1 X 5 days,5 mL 1-0-1 X 5 days,correct,False,False
+rx-17-notes.png,notes,medicine,2,2,strength,,,blank,True,False
+rx-17-notes.png,notes,medicine,2,2,dose,5 mL,5 mL,correct,True,False
+rx-17-notes.png,notes,medicine,2,2,route,,,blank,False,False
+rx-17-notes.png,notes,medicine,2,2,frequency,1-0-1,1-0-1,correct,True,False
+rx-17-notes.png,notes,medicine,2,2,food_timing,,,blank,False,False
+rx-17-notes.png,notes,medicine,2,2,duration,5 days,5 days,correct,True,False
+rx-17-notes.png,notes,medicine,2,2,quantity,,,blank,False,False
+rx-17-notes.png,notes,medicine,3,3,name,TAB Demo Pine,TAB Demo Pine,correct,False,False
+rx-17-notes.png,notes,medicine,3,3,dosage,15 mg 1-1-1,15 mg 1-1-1,correct,False,False
+rx-17-notes.png,notes,medicine,3,3,strength,15 mg,15 mg,correct,True,False
+rx-17-notes.png,notes,medicine,3,3,dose,,,blank,True,False
+rx-17-notes.png,notes,medicine,3,3,route,,,blank,False,False
+rx-17-notes.png,notes,medicine,3,3,frequency,1-1-1,1-1-1,correct,True,False
+rx-17-notes.png,notes,medicine,3,3,food_timing,,,blank,False,False
+rx-17-notes.png,notes,medicine,3,3,duration,,,blank,True,False
+rx-17-notes.png,notes,medicine,3,3,quantity,,,blank,False,False
+rx-18-notes.png,notes,header,,,patient,Jordan Example,Jordan Example,correct,False,False
+rx-18-notes.png,notes,header,,,patient_id,DEMO-P018,DEMO-P018,correct,False,True
+rx-18-notes.png,notes,header,,,prescription_date,18 October 2026,18 October 2026 Prescriber: Dr. Casey Test,incorrect,False,False
+rx-18-notes.png,notes,header,,,prescriber,Dr. Casey Test,,missing,False,False
+rx-18-notes.png,notes,header,,,specialty,,,blank,False,False
+rx-18-notes.png,notes,header,,,facility,Demo Cedar Clinic,Demo Cedar Clinic,correct,False,False
+rx-18-notes.png,notes,header,,,prescription_reference,DEMO-RX018,DEMO-RX018,correct,False,False
+rx-18-notes.png,notes,header,,,visit_reference,,,blank,False,False
+rx-18-notes.png,notes,header,,,advice,,,blank,False,False
+rx-18-notes.png,notes,header,,,follow_up,Review after 2 weeks,Review after 2 weeks,correct,False,False
+rx-18-notes.png,notes,medicine,1,1,name,TAB Demo Meadow,TAB Demo Meadow,correct,False,False
+rx-18-notes.png,notes,medicine,1,1,dosage,5 mg 1-0-1 X 4 days after meals,5 mg 1-0-1 X 4 days after meals,correct,False,False
+rx-18-notes.png,notes,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-18-notes.png,notes,medicine,1,1,dose,,,blank,True,False
+rx-18-notes.png,notes,medicine,1,1,route,,,blank,False,False
+rx-18-notes.png,notes,medicine,1,1,frequency,1-0-1,1-0-1,correct,True,False
+rx-18-notes.png,notes,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-18-notes.png,notes,medicine,1,1,duration,4 days,4 days,correct,True,False
+rx-18-notes.png,notes,medicine,1,1,quantity,,,blank,False,False
+rx-18-notes.png,notes,medicine,2,2,name,SYP Demo Pine,SYP Demo Pine,correct,False,False
+rx-18-notes.png,notes,medicine,2,2,dosage,5 mL 1-1-1 X 5 days,5 mL 1-1-1 X 5 days,correct,False,False
+rx-18-notes.png,notes,medicine,2,2,strength,,,blank,True,False
+rx-18-notes.png,notes,medicine,2,2,dose,5 mL,5 mL,correct,True,False
+rx-18-notes.png,notes,medicine,2,2,route,,,blank,False,False
+rx-18-notes.png,notes,medicine,2,2,frequency,1-1-1,1-1-1,correct,True,False
+rx-18-notes.png,notes,medicine,2,2,food_timing,,,blank,False,False
+rx-18-notes.png,notes,medicine,2,2,duration,5 days,5 days,correct,True,False
+rx-18-notes.png,notes,medicine,2,2,quantity,,,blank,False,False
+rx-19-notes.png,notes,header,,,patient,Morgan Sample,Morgan Sample,correct,False,False
+rx-19-notes.png,notes,header,,,patient_id,DEMO-P019,DEMO-P019,correct,False,False
+rx-19-notes.png,notes,header,,,prescription_date,19 October 2026,19 October 2026 Prescriber: Dr. Riley Fixture,incorrect,False,False
+rx-19-notes.png,notes,header,,,prescriber,Dr. Riley Fixture,,missing,False,False
+rx-19-notes.png,notes,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-19-notes.png,notes,header,,,facility,Demo Harbor Hospital,,missing,False,True
+rx-19-notes.png,notes,header,,,prescription_reference,DEMO-RX019,DEMO-RX019,correct,False,False
+rx-19-notes.png,notes,header,,,visit_reference,DEMO-V019,DEMO-V019,correct,False,False
+rx-19-notes.png,notes,header,,,advice,ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.,ADVISED TO BRING THIS MOCK DOCUMENT FOR REVIEW.,correct,False,False
+rx-19-notes.png,notes,header,,,follow_up,FOLLOW UP ON MONDAY AT 3 PM,FOLLOW UP ON MONDAY AT 3 PM,correct,False,False
+rx-19-notes.png,notes,medicine,1,1,name,TAB Demo Pine,TAB Demo Pine,correct,False,False
+rx-19-notes.png,notes,medicine,1,1,dosage,5 mg 1-1-1 X 4 days after meals Review the written directions at the next visit.,5 mg 1-1-1 X 4 days after meals Review the written directions at the next visit.,correct,False,False
+rx-19-notes.png,notes,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-19-notes.png,notes,medicine,1,1,dose,,,blank,True,False
+rx-19-notes.png,notes,medicine,1,1,route,,,blank,False,False
+rx-19-notes.png,notes,medicine,1,1,frequency,1-1-1,1-1-1,correct,True,False
+rx-19-notes.png,notes,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-19-notes.png,notes,medicine,1,1,duration,4 days,4 days,correct,True,False
+rx-19-notes.png,notes,medicine,1,1,quantity,,,blank,False,False
+rx-19-notes.png,notes,medicine,2,2,name,SYP Demo Maple,SYP Demo Maple,correct,False,False
+rx-19-notes.png,notes,medicine,2,2,dosage,5 mL 0-0-1 X 5 days,5 mL 0-0-1 X 5 days,correct,False,False
+rx-19-notes.png,notes,medicine,2,2,strength,,,blank,True,False
+rx-19-notes.png,notes,medicine,2,2,dose,5 mL,5 mL,correct,True,False
+rx-19-notes.png,notes,medicine,2,2,route,,,blank,False,False
+rx-19-notes.png,notes,medicine,2,2,frequency,0-0-1,0-0-1,correct,True,False
+rx-19-notes.png,notes,medicine,2,2,food_timing,,,blank,False,False
+rx-19-notes.png,notes,medicine,2,2,duration,5 days,5 days,correct,True,False
+rx-19-notes.png,notes,medicine,2,2,quantity,,,blank,False,False
+rx-19-notes.png,notes,medicine,3,3,name,TAB Demo Cedar,TAB Demo Cedar,correct,False,False
+rx-19-notes.png,notes,medicine,3,3,dosage,15 mg 1-0-1,15 mg 1-0-1,correct,False,False
+rx-19-notes.png,notes,medicine,3,3,strength,15 mg,15 mg,correct,True,False
+rx-19-notes.png,notes,medicine,3,3,dose,,,blank,True,False
+rx-19-notes.png,notes,medicine,3,3,route,,,blank,False,False
+rx-19-notes.png,notes,medicine,3,3,frequency,1-0-1,1-0-1,correct,True,False
+rx-19-notes.png,notes,medicine,3,3,food_timing,,,blank,False,False
+rx-19-notes.png,notes,medicine,3,3,duration,,,blank,True,False
+rx-19-notes.png,notes,medicine,3,3,quantity,,,blank,False,False
+rx-20-notes.png,notes,header,,,patient,Taylor Mock,Taylor Mock,correct,False,False
+rx-20-notes.png,notes,header,,,patient_id,DEMO-P020,DEMO-P020,correct,False,False
+rx-20-notes.png,notes,header,,,prescription_date,20 October 2026,20 October 2026 Prescriber: Dr. Avery Example,incorrect,False,False
+rx-20-notes.png,notes,header,,,prescriber,Dr. Avery Example,,missing,False,False
+rx-20-notes.png,notes,header,,,specialty,General Practice,General Practice,correct,False,False
+rx-20-notes.png,notes,header,,,facility,Demo Orchard Clinic,,missing,False,True
+rx-20-notes.png,notes,header,,,prescription_reference,,,blank,False,False
+rx-20-notes.png,notes,header,,,visit_reference,,,blank,False,False
+rx-20-notes.png,notes,header,,,advice,,,blank,False,False
+rx-20-notes.png,notes,header,,,follow_up,Review after 2 weeks,Review after 2 weeks,correct,False,False
+rx-20-notes.png,notes,medicine,1,1,name,TAB Demo Maple,TAB Demo Maple,correct,False,False
+rx-20-notes.png,notes,medicine,1,1,dosage,5 mg 0-0-1 X 4 days after meals,5 mg 0-0-1 X 4 days after meals,correct,False,False
+rx-20-notes.png,notes,medicine,1,1,strength,5 mg,5 mg,correct,True,False
+rx-20-notes.png,notes,medicine,1,1,dose,,,blank,True,False
+rx-20-notes.png,notes,medicine,1,1,route,,,blank,False,False
+rx-20-notes.png,notes,medicine,1,1,frequency,0-0-1,0-0-1,correct,True,False
+rx-20-notes.png,notes,medicine,1,1,food_timing,after meals,after meals,correct,False,False
+rx-20-notes.png,notes,medicine,1,1,duration,4 days,4 days,correct,True,False
+rx-20-notes.png,notes,medicine,1,1,quantity,,,blank,False,False
+rx-20-notes.png,notes,medicine,2,2,name,SYP Demo Cedar,SYP Demo Cedar,correct,False,False
+rx-20-notes.png,notes,medicine,2,2,dosage,5 mL 1-0-1 X 5 days,5 mL 1-0-1 X 5 days,correct,False,False
+rx-20-notes.png,notes,medicine,2,2,strength,,,blank,True,False
+rx-20-notes.png,notes,medicine,2,2,dose,5 mL,5 mL,correct,True,False
+rx-20-notes.png,notes,medicine,2,2,route,,,blank,False,False
+rx-20-notes.png,notes,medicine,2,2,frequency,1-0-1,1-0-1,correct,True,False
+rx-20-notes.png,notes,medicine,2,2,food_timing,,,blank,False,False
+rx-20-notes.png,notes,medicine,2,2,duration,5 days,5 days,correct,True,False
+rx-20-notes.png,notes,medicine,2,2,quantity,,,blank,False,False

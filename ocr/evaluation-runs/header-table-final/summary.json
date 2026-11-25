@@ -1,0 +1,432 @@
+{
+  "timestamp_utc": "2026-11-17T14:28:09.147990+00:00",
+  "answer_key_sha256": "e5b91543fb272e0c17119fcf6459ce5b1b0e4fe40e2a94764c9f4d641cd722f0",
+  "source_sha256": {
+    "extractor.py": "106f3d3d9d9dd25fe950e988f9dbb190e924f67143d97f4cd516a0d0ad52780b",
+    "prescription_fields.py": "c8a4f53120f9a7fc044a951311ab1d52a0a2cab22b0a7b21ad90502f4ae641a9",
+    "prescription_notes.py": "3432b645d7055baceeb2bc363e0e0913ef5975ee8132038bb8c834985c1c89e8",
+    "prescription_table.py": "9746de7cae044645514a3307a7dd346b8babcdc4e053b3a544b9b4043cf643eb"
+  },
+  "documents": [
+    {
+      "file": "rx-01-single.png",
+      "expected_layout": "single",
+      "actual_layout": "single",
+      "expected_rows": 0,
+      "extracted_rows": 0,
+      "matched_rows": 0,
+      "elapsed_ms": 1000,
+      "error": null,
+      "image_sha256": "7fd5265dbb450afcccea4377dd688d4c6fed2fdbedef2756422be757b3881744"
+    },
+    {
+      "file": "rx-02-single.png",
+      "expected_layout": "single",
+      "actual_layout": "single",
+      "expected_rows": 0,
+      "extracted_rows": 0,
+      "matched_rows": 0,
+      "elapsed_ms": 822,
+      "error": null,
+      "image_sha256": "38539c57504fce8f3bc46ec97a6058a8616de8b6cc47ec1e4b757f03076a97ef"
+    },
+    {
+      "file": "rx-03-single.png",
+      "expected_layout": "single",
+      "actual_layout": "single",
+      "expected_rows": 0,
+      "extracted_rows": 0,
+      "matched_rows": 0,
+      "elapsed_ms": 883,
+      "error": null,
+      "image_sha256": "7d91994e49be7bae9c94d3572f1732c66ee76dc12b75e88fa6496023793ffef0"
+    },
+    {
+      "file": "rx-04-single.png",
+      "expected_layout": "single",
+      "actual_layout": "single",
+      "expected_rows": 0,
+      "extracted_rows": 0,
+      "matched_rows": 0,
+      "elapsed_ms": 939,
+      "error": null,
+      "image_sha256": "7682347a93e6e7bccc7c56728fd2ace367869a369afc7626444c8c1add86332e"
+    },
+    {
+      "file": "rx-05-single.png",
+      "expected_layout": "single",
+      "actual_layout": "single",
+      "expected_rows": 0,
+      "extracted_rows": 0,
+      "matched_rows": 0,
+      "elapsed_ms": 985,
+      "error": null,
+      "image_sha256": "d63eb72fbbc7b1e1d63ce396def8d048357c8a716e1a8448ae658739b77958f3"
+    },
+    {
+      "file": "rx-06-single.png",
+      "expected_layout": "single",
+      "actual_layout": "single",
+      "expected_rows": 0,
+      "extracted_rows": 0,
+      "matched_rows": 0,
+      "elapsed_ms": 897,
+      "error": null,
+      "image_sha256": "02e17752dcbe039fe13a05e4bd1383ae7b23a1a6d2f714df1ae38bdc20938609"
+    },
+    {
+      "file": "rx-07-table.png",
+      "expected_layout": "table",
+      "actual_layout": "table",
+      "expected_rows": 3,
+      "extracted_rows": 3,
+      "matched_rows": 3,
+      "elapsed_ms": 1948,
+      "error": null,
+      "image_sha256": "45f6319dffeceb558dff25d5c5c36209b456913dfbc9259fff51164f87b9e9e6"
+    },
+    {
+      "file": "rx-08-table.png",
+      "expected_layout": "table",
+      "actual_layout": "table",
+      "expected_rows": 2,
+      "extracted_rows": 2,
+      "matched_rows": 2,
+      "elapsed_ms": 1725,
+      "error": null,
+      "image_sha256": "14b830514447cfbb5cb7369913137dbc59ad4d89f1407fab74ae5ef87126751a"
+    },
+    {
+      "file": "rx-09-table.png",
+      "expected_layout": "table",
+      "actual_layout": "table",
+      "expected_rows": 3,
+      "extracted_rows": 3,
+      "matched_rows": 3,
+      "elapsed_ms": 1887,
+      "error": null,
+      "image_sha256": "4222a865b2c2a65608b210ed3334f5d6a318b416a10f105ad68a45c62ccaee31"
+    },
+    {
+      "file": "rx-10-table.png",
+      "expected_layout": "table",
+      "actual_layout": "table",
+      "expected_rows": 2,
+      "extracted_rows": 2,
+      "matched_rows": 2,
+      "elapsed_ms": 1717,
+      "error": null,
+      "image_sha256": "ee543f3d1f1610123db4d52f6628fa9047449c8cbda7aca5b68c81be1f675e56"
+    },
+    {
+      "file": "rx-11-table.png",
+      "expected_layout": "table",
+      "actual_layout": "table",
+      "expected_rows": 3,
+      "extracted_rows": 3,
+      "matched_rows": 3,
+      "elapsed_ms": 1868,
+      "error": null,
+      "image_sha256": "dda52e236f8fa8f3e55e25ac8a6032d162d2dd664117e87476620c51870c6c68"
+    },
+    {
+      "file": "rx-12-table.png",
+      "expected_layout": "table",
+      "actual_layout": "table",
+      "expected_rows": 2,
+      "extracted_rows": 2,
+      "matched_rows": 2,
+      "elapsed_ms": 1616,
+      "error": null,
+      "image_sha256": "52c2560cab7b2e7007e07820ce1000ae3e1d3f1fcc1d8a5b39429b9f3118a904"
+    },
+    {
+      "file": "rx-13-table.png",
+      "expected_layout": "table",
+      "actual_layout": "table",
+      "expected_rows": 3,
+      "extracted_rows": 3,
+      "matched_rows": 3,
+      "elapsed_ms": 1912,
+      "error": null,
+      "image_sha256": "d261b130d5cc2a40ac1f792c60e33997072a3967d4afc54e5b391889f593fb9d"
+    },
+    {
+      "file": "rx-14-notes.png",
+      "expected_layout": "notes",
+      "actual_layout": "notes",
+      "expected_rows": 2,
+      "extracted_rows": 2,
+      "matched_rows": 2,
+      "elapsed_ms": 1525,
+      "error": null,
+      "image_sha256": "ce79d01d562cd787541c2ea6bbf4037694d12aab6d2a6f34c66b2ffe9356e41f"
+    },
+    {
+      "file": "rx-15-notes.png",
+      "expected_layout": "notes",
+      "actual_layout": "notes",
+      "expected_rows": 3,
+      "extracted_rows": 3,
+      "matched_rows": 3,
+      "elapsed_ms": 1684,
+      "error": null,
+      "image_sha256": "af95a0ae8fe8b9516478a9fcf3d0c203b609821ab3eba2bde65aa517f525e23a"
+    },
+    {
+      "file": "rx-16-notes.png",
+      "expected_layout": "notes",
+      "actual_layout": "notes",
+      "expected_rows": 2,
+      "extracted_rows": 2,
+      "matched_rows": 2,
+      "elapsed_ms": 1378,
+      "error": null,
+      "image_sha256": "aebcf1670ebc4945f8dd87c4688296bafbb813ea6afea815e966af067be84c30"
+    },
+    {
+      "file": "rx-17-notes.png",
+      "expected_layout": "notes",
+      "actual_layout": "notes",
+      "expected_rows": 3,
+      "extracted_rows": 3,
+      "matched_rows": 3,
+      "elapsed_ms": 1802,
+      "error": null,
+      "image_sha256": "8ecbc1dd8643a1b4b11580f7d97b063df8a2d875cfb1dd23c5398a4a57cc201e"
+    },
+    {
+      "file": "rx-18-notes.png",
+      "expected_layout": "notes",
+      "actual_layout": "notes",
+      "expected_rows": 2,
+      "extracted_rows": 2,
+      "matched_rows": 2,
+      "elapsed_ms": 1419,
+      "error": null,
+      "image_sha256": "189d321121f81dd204a2282ac5ddb327ec7b3a92bf2eda7dcc8e25e1c1069b78"
+    },
+    {
+      "file": "rx-19-notes.png",
+      "expected_layout": "notes",
+      "actual_layout": "notes",
+      "expected_rows": 3,
+      "extracted_rows": 3,
+      "matched_rows": 3,
+      "elapsed_ms": 1736,
+      "error": null,
+      "image_sha256": "345963b09540439a68aa201db5d80953aac09fe5d4a463dd85a7935b8c7535ab"
+    },
+    {
+      "file": "rx-20-notes.png",
+      "expected_layout": "notes",
+      "actual_layout": "notes",
+      "expected_rows": 2,
+      "extracted_rows": 2,
+      "matched_rows": 2,
+      "elapsed_ms": 1452,
+      "error": null,
+      "image_sha256": "24a107c27ca99560ded6745cc7347627e5980e21b0beb1038fd4371335307011"
+    }
+  ],
+  "totals": {
+    "correct": 415,
+    "blank": 135,
+    "critical_correct": 137,
+    "expected_rows": 35,
+    "extracted_rows": 35,
+    "matched_rows": 35,
+    "incorrect": 1
+  },
+  "field_accuracy": {
+    "correct": 415,
+    "expected_nonempty": 416,
+    "percent": 99.76
+  },
+  "critical_accuracy": {
+    "correct": 137,
+    "expected_nonempty": 137,
+    "percent": 100.0
+  },
+  "by_layout": {
+    "single": {
+      "correct": 68,
+      "expected_nonempty": 68,
+      "percent": 100.0,
+      "blank": 28
+    },
+    "table": {
+      "correct": 201,
+      "expected_nonempty": 201,
+      "percent": 100.0,
+      "blank": 31
+    },
+    "notes": {
+      "correct": 146,
+      "expected_nonempty": 147,
+      "percent": 99.32,
+      "blank": 76,
+      "incorrect": 1
+    }
+  },
+  "by_area": {
+    "header": {
+      "correct": 182,
+      "expected_nonempty": 183,
+      "percent": 99.45,
+      "blank": 53,
+      "incorrect": 1
+    },
+    "medicine": {
+      "correct": 233,
+      "expected_nonempty": 233,
+      "percent": 100.0,
+      "blank": 82
+    }
+  },
+  "by_field": {
+    "header.patient": {
+      "correct": 20,
+      "expected_nonempty": 20,
+      "percent": 100.0
+    },
+    "header.patient_id": {
+      "correct": 20,
+      "expected_nonempty": 20,
+      "percent": 100.0
+    },
+    "header.prescription_date": {
+      "correct": 20,
+      "expected_nonempty": 20,
+      "percent": 100.0
+    },
+    "header.prescriber": {
+      "correct": 20,
+      "expected_nonempty": 20,
+      "percent": 100.0
+    },
+    "header.specialty": {
+      "correct": 14,
+      "expected_nonempty": 14,
+      "percent": 100.0,
+      "blank": 6
+    },
+    "header.facility": {
+      "correct": 20,
+      "expected_nonempty": 20,
+      "percent": 100.0
+    },
+    "header.prescription_reference": {
+      "correct": 15,
+      "expected_nonempty": 15,
+      "percent": 100.0,
+      "blank": 5
+    },
+    "header.visit_reference": {
+      "correct": 9,
+      "expected_nonempty": 10,
+      "percent": 90.0,
+      "blank": 10,
+      "incorrect": 1
+    },
+    "header.advice": {
+      "correct": 7,
+      "expected_nonempty": 7,
+      "percent": 100.0,
+      "blank": 13
+    },
+    "header.follow_up": {
+      "correct": 11,
+      "expected_nonempty": 11,
+      "percent": 100.0,
+      "blank": 9
+    },
+    "header.product": {
+      "correct": 6,
+      "expected_nonempty": 6,
+      "percent": 100.0
+    },
+    "header.frequency": {
+      "correct": 6,
+      "expected_nonempty": 6,
+      "percent": 100.0
+    },
+    "header.duration": {
+      "correct": 6,
+      "expected_nonempty": 6,
+      "percent": 100.0
+    },
+    "header.strength": {
+      "correct": 3,
+      "expected_nonempty": 3,
+      "percent": 100.0,
+      "blank": 3
+    },
+    "header.dose": {
+      "correct": 2,
+      "expected_nonempty": 2,
+      "percent": 100.0,
+      "blank": 4
+    },
+    "header.route": {
+      "correct": 3,
+      "expected_nonempty": 3,
+      "percent": 100.0,
+      "blank": 3
+    },
+    "medicine.name": {
+      "correct": 35,
+      "expected_nonempty": 35,
+      "percent": 100.0
+    },
+    "medicine.dosage": {
+      "correct": 35,
+      "expected_nonempty": 35,
+      "percent": 100.0
+    },
+    "medicine.strength": {
+      "correct": 28,
+      "expected_nonempty": 28,
+      "percent": 100.0,
+      "blank": 7
+    },
+    "medicine.dose": {
+      "correct": 25,
+      "expected_nonempty": 25,
+      "percent": 100.0,
+      "blank": 10
+    },
+    "medicine.route": {
+      "correct": 18,
+      "expected_nonempty": 18,
+      "percent": 100.0,
+      "blank": 17
+    },
+    "medicine.frequency": {
+      "correct": 35,
+      "expected_nonempty": 35,
+      "percent": 100.0
+    },
+    "medicine.food_timing": {
+      "correct": 18,
+      "expected_nonempty": 18,
+      "percent": 100.0,
+      "blank": 17
+    },
+    "medicine.duration": {
+      "correct": 32,
+      "expected_nonempty": 32,
+      "percent": 100.0,
+      "blank": 3
+    },
+    "medicine.quantity": {
+      "correct": 7,
+      "expected_nonempty": 7,
+      "percent": 100.0,
+      "blank": 28
+    }
+  },
+  "method": "Exact comparison after NFC/case/whitespace normalization only. Answer key unchanged. Newly added unannotated fields excluded. Row alignment uses one-to-one name similarity >=0.65; see alignment.csv for audit. Warnings on the same medicine row or field count as flagged, except general review messages.",
+  "critical_missing_unflagged": 0,
+  "unflagged_incorrect_full_instructions": 0
+}

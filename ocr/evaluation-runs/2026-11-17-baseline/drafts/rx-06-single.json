@@ -1,0 +1,189 @@
+{
+  "schema": "careguide-ocr-local-v1",
+  "documentType": "single",
+  "status": "needs_review",
+  "confirmed": false,
+  "rawText": "FICTIONAL PRESCRIPTION / OCR EVALUATION ONLY\nSingle-product form\nPatient: Riley Fixture Patient ID: DEMO-P006\nPrescription Date: 06 October 2026 Prescriber: Dr. Alex Demo\nClinic: Demo Cedar Clinic\nPrescription Reference: DEMO-RX006\nProduct: Pine Test Gel\nFrequency: Once daily\nDuration: 8 days\nDose: One pump\nDEMO DOCUMENT 06 | NOCLINICAL USE | PAGE1OF1",
+  "fields": {
+    "patient": {
+      "value": "Riley Fixture Patient ID: DEMO-P006",
+      "candidates": [
+        {
+          "value": "Riley Fixture Patient ID: DEMO-P006",
+          "sourceText": "Patient: Riley Fixture Patient ID: DEMO-P006",
+          "confidence": 90.0
+        }
+      ]
+    },
+    "product": {
+      "value": "Pine Test Gel",
+      "candidates": [
+        {
+          "value": "Pine Test Gel",
+          "sourceText": "Product: Pine Test Gel",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "frequency": {
+      "value": "Once daily",
+      "candidates": [
+        {
+          "value": "Once daily",
+          "sourceText": "Frequency: Once daily",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "duration": {
+      "value": "8 days",
+      "candidates": [
+        {
+          "value": "8 days",
+          "sourceText": "Duration: 8 days",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "prescriber": {
+      "value": "",
+      "candidates": []
+    },
+    "facility": {
+      "value": "Demo Cedar Clinic",
+      "candidates": [
+        {
+          "value": "Demo Cedar Clinic",
+          "sourceText": "Clinic: Demo Cedar Clinic",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "prescription_reference": {
+      "value": "DEMO-RX006",
+      "candidates": [
+        {
+          "value": "DEMO-RX006",
+          "sourceText": "Prescription Reference: DEMO-RX006",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "visit_reference": {
+      "value": "",
+      "candidates": []
+    },
+    "specialty": {
+      "value": "",
+      "candidates": []
+    },
+    "age": {
+      "value": "",
+      "candidates": []
+    },
+    "sex": {
+      "value": "",
+      "candidates": []
+    },
+    "gender": {
+      "value": "",
+      "candidates": []
+    },
+    "date_of_birth": {
+      "value": "",
+      "candidates": []
+    },
+    "registration_number": {
+      "value": "",
+      "candidates": []
+    },
+    "qualification": {
+      "value": "",
+      "candidates": []
+    },
+    "prescriber_department": {
+      "value": "",
+      "candidates": []
+    },
+    "facility_department": {
+      "value": "",
+      "candidates": []
+    },
+    "strength": {
+      "value": "",
+      "candidates": []
+    },
+    "dose": {
+      "value": "One pump",
+      "candidates": [
+        {
+          "value": "One pump",
+          "sourceText": "Dose: One pump",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "route": {
+      "value": "",
+      "candidates": []
+    },
+    "patient_id": {
+      "value": "",
+      "candidates": []
+    },
+    "prescription_date": {
+      "value": "06 October 2026 Prescriber: Dr. Alex Demo",
+      "candidates": [
+        {
+          "value": "06 October 2026 Prescriber: Dr. Alex Demo",
+          "sourceText": "Prescription Date: 06 October 2026 Prescriber: Dr. Alex Demo",
+          "confidence": 91.0
+        }
+      ]
+    },
+    "advice": {
+      "value": "",
+      "candidates": []
+    },
+    "follow_up": {
+      "value": "",
+      "candidates": []
+    },
+    "brand_name": {
+      "value": "",
+      "candidates": []
+    },
+    "generic_name": {
+      "value": "",
+      "candidates": []
+    },
+    "medicine_type": {
+      "value": "",
+      "candidates": []
+    },
+    "instructions": {
+      "value": "",
+      "candidates": []
+    },
+    "refills": {
+      "value": "",
+      "candidates": []
+    },
+    "as_needed": {
+      "value": null,
+      "candidates": []
+    },
+    "indication": {
+      "value": "",
+      "candidates": []
+    }
+  },
+  "issues": [],
+  "processingMs": 731,
+  "settings": {
+    "enhance": true,
+    "rotation": 0,
+    "layout": "detect"
+  },
+  "scope": "Printed English mock documents with explicit labels; not a treatment plan."
+}

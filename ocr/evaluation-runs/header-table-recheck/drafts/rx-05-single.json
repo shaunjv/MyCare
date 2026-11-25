@@ -1,0 +1,219 @@
+{
+  "schema": "careguide-ocr-local-v1",
+  "documentType": "single",
+  "status": "needs_review",
+  "confirmed": false,
+  "rawText": "FICTIONAL PRESCRIPTION / OCR EVALUATION ONLY\nSingle-product form\nPatient: Casey Test Patient ID: DEMO-P005\nPrescription Date: 05 October 2026 Prescriber: Dr. Robin Demo\nClinic: Demo Orchard Clinic Specialty: General Practice\nPrescription Reference: DEMO-RX005 Visit No: DEMO-V005\nProduct: River Example Gel\nFrequency: Every 8 hours\nDuration: 7 days\nStrength: 1%\nRoute: Topical\nDEMO DOCUMENT 05 | NOCLINICAL USE | PAGE 1 OF 1",
+  "fields": {
+    "patient": {
+      "value": "Casey Test",
+      "candidates": [
+        {
+          "value": "Casey Test",
+          "sourceText": "Patient: Casey Test",
+          "confidence": 90.0
+        }
+      ]
+    },
+    "product": {
+      "value": "River Example Gel",
+      "candidates": [
+        {
+          "value": "River Example Gel",
+          "sourceText": "Product: River Example Gel",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "frequency": {
+      "value": "Every 8 hours",
+      "candidates": [
+        {
+          "value": "Every 8 hours",
+          "sourceText": "Frequency: Every 8 hours",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "duration": {
+      "value": "7 days",
+      "candidates": [
+        {
+          "value": "7 days",
+          "sourceText": "Duration: 7 days",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "prescriber": {
+      "value": "Dr. Robin Demo",
+      "candidates": [
+        {
+          "value": "Dr. Robin Demo",
+          "sourceText": "Prescriber: Dr. Robin Demo",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "facility": {
+      "value": "Demo Orchard Clinic",
+      "candidates": [
+        {
+          "value": "Demo Orchard Clinic",
+          "sourceText": "Clinic: Demo Orchard Clinic",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "prescription_reference": {
+      "value": "DEMO-RX005",
+      "candidates": [
+        {
+          "value": "DEMO-RX005",
+          "sourceText": "Prescription Reference: DEMO-RX005",
+          "confidence": 90.0
+        }
+      ]
+    },
+    "visit_reference": {
+      "value": "DEMO-V005",
+      "candidates": [
+        {
+          "value": "DEMO-V005",
+          "sourceText": "Visit No: DEMO-V005",
+          "confidence": 90.0
+        }
+      ]
+    },
+    "specialty": {
+      "value": "General Practice",
+      "candidates": [
+        {
+          "value": "General Practice",
+          "sourceText": "Specialty: General Practice",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "age": {
+      "value": "",
+      "candidates": []
+    },
+    "sex": {
+      "value": "",
+      "candidates": []
+    },
+    "gender": {
+      "value": "",
+      "candidates": []
+    },
+    "date_of_birth": {
+      "value": "",
+      "candidates": []
+    },
+    "registration_number": {
+      "value": "",
+      "candidates": []
+    },
+    "qualification": {
+      "value": "",
+      "candidates": []
+    },
+    "prescriber_department": {
+      "value": "",
+      "candidates": []
+    },
+    "facility_department": {
+      "value": "",
+      "candidates": []
+    },
+    "strength": {
+      "value": "1%",
+      "candidates": [
+        {
+          "value": "1%",
+          "sourceText": "Strength: 1%",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "dose": {
+      "value": "",
+      "candidates": []
+    },
+    "route": {
+      "value": "Topical",
+      "candidates": [
+        {
+          "value": "Topical",
+          "sourceText": "Route: Topical",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "patient_id": {
+      "value": "DEMO-P005",
+      "candidates": [
+        {
+          "value": "DEMO-P005",
+          "sourceText": "Patient ID: DEMO-P005",
+          "confidence": 90.0
+        }
+      ]
+    },
+    "prescription_date": {
+      "value": "05 October 2026",
+      "candidates": [
+        {
+          "value": "05 October 2026",
+          "sourceText": "Prescription Date: 05 October 2026",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "advice": {
+      "value": "",
+      "candidates": []
+    },
+    "follow_up": {
+      "value": "",
+      "candidates": []
+    },
+    "brand_name": {
+      "value": "",
+      "candidates": []
+    },
+    "generic_name": {
+      "value": "",
+      "candidates": []
+    },
+    "medicine_type": {
+      "value": "",
+      "candidates": []
+    },
+    "instructions": {
+      "value": "",
+      "candidates": []
+    },
+    "refills": {
+      "value": "",
+      "candidates": []
+    },
+    "as_needed": {
+      "value": null,
+      "candidates": []
+    },
+    "indication": {
+      "value": "",
+      "candidates": []
+    }
+  },
+  "issues": [],
+  "processingMs": 926,
+  "settings": {
+    "enhance": true,
+    "rotation": 0,
+    "layout": "detect"
+  },
+  "scope": "Printed English mock documents with explicit labels; not a treatment plan."
+}

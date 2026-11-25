@@ -1,0 +1,521 @@
+{
+  "schema": "careguide-ocr-table-local-v1",
+  "documentType": "table",
+  "status": "needs_review",
+  "confirmed": false,
+  "rawText": "FICTIONAL PRESCRIPTION / OCR EVALUATION ONLY\nMedication order\nPatient Name: Casey Test Patient ID: DEMO-P013\nPrescription Date: 13 October 2026 Prescriber: Dr. Robin Demo\nClinic: Demo Harbor Hospital Specialty: General Practice\nPrescription Reference: DEMO-RX013 Visit No: DEMO-V013\nMedicine Name Dosage Duration\n1) TAB Demo Maple 5 mg 1 tablet orally twice daily 4 days\n(after meals) Tot: 10 tablets\n2) TAB Demo Cedar 10 mg 2 tablets orally every 8 hours 5 days\n3) TAB Demo Harbor 15 mg 3 tablets orally once daily 6 days\n(after meals)\nAdvice: Bring this mock document to review.\nFollow Up: 28-10-2026\nDEMO DOCUMENT 13 | NOCLINICAL USE | PAGE 1 OF 1",
+  "fields": {
+    "patient": {
+      "value": "Casey Test",
+      "candidates": [
+        {
+          "value": "Casey Test",
+          "sourceText": "Patient Name: Casey Test",
+          "confidence": 91.0
+        },
+        {
+          "value": "Casey Test",
+          "sourceText": "Patient Name: Casey Test",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "patient_id": {
+      "value": "DEMO-P013",
+      "candidates": [
+        {
+          "value": "DEMO-P013",
+          "sourceText": "Patient Name: Casey Test Patient ID: DEMO-P013",
+          "confidence": 90.0
+        }
+      ]
+    },
+    "prescription_date": {
+      "value": "13 October 2026",
+      "candidates": [
+        {
+          "value": "13 October 2026",
+          "sourceText": "Prescription Date: 13 October 2026 Prescriber: Dr. Robin Demo",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "advice": {
+      "value": "Bring this mock document to review.",
+      "candidates": [
+        {
+          "value": "Bring this mock document to review.",
+          "sourceText": "Advice: Bring this mock document to review.",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "follow_up": {
+      "value": "28-10-2026",
+      "candidates": [
+        {
+          "value": "28-10-2026",
+          "sourceText": "Follow Up: 28-10-2026",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "prescriber": {
+      "value": "Dr. Robin Demo",
+      "candidates": [
+        {
+          "value": "Dr. Robin Demo",
+          "sourceText": "Prescriber: Dr. Robin Demo",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "facility": {
+      "value": "Demo Harbor Hospital",
+      "candidates": [
+        {
+          "value": "Demo Harbor Hospital",
+          "sourceText": "Clinic: Demo Harbor Hospital",
+          "confidence": 95.0
+        },
+        {
+          "value": "Demo Harbor Hospital",
+          "sourceText": "Clinic: Demo Harbor Hospital",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "prescription_reference": {
+      "value": "DEMO-RX013",
+      "candidates": [
+        {
+          "value": "DEMO-RX013",
+          "sourceText": "Prescription Reference: DEMO-RX013",
+          "confidence": 91.0
+        }
+      ]
+    },
+    "visit_reference": {
+      "value": "DEMO-V013",
+      "candidates": [
+        {
+          "value": "DEMO-V013",
+          "sourceText": "Visit No: DEMO-V013",
+          "confidence": 91.0
+        }
+      ]
+    },
+    "specialty": {
+      "value": "General Practice",
+      "candidates": [
+        {
+          "value": "General Practice",
+          "sourceText": "Specialty: General Practice",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "age": {
+      "value": "",
+      "candidates": []
+    },
+    "sex": {
+      "value": "",
+      "candidates": []
+    },
+    "gender": {
+      "value": "",
+      "candidates": []
+    },
+    "date_of_birth": {
+      "value": "",
+      "candidates": []
+    },
+    "registration_number": {
+      "value": "",
+      "candidates": []
+    },
+    "qualification": {
+      "value": "",
+      "candidates": []
+    },
+    "prescriber_department": {
+      "value": "",
+      "candidates": []
+    },
+    "facility_department": {
+      "value": "",
+      "candidates": []
+    }
+  },
+  "medicines": [
+    {
+      "name": {
+        "value": "TAB Demo Maple 5 mg",
+        "candidates": [
+          {
+            "value": "TAB Demo Maple 5 mg",
+            "sourceText": "1) TAB Demo Maple 5 mg",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "1 tablet orally twice daily (after meals)",
+        "candidates": [
+          {
+            "value": "1 tablet orally twice daily (after meals)",
+            "sourceText": "1 tablet orally twice daily (after meals)",
+            "confidence": 82.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "after meals",
+        "candidates": [
+          {
+            "value": "after meals",
+            "sourceText": "(after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "duration": {
+        "value": "4 days",
+        "candidates": [
+          {
+            "value": "4 days",
+            "sourceText": "4 days",
+            "confidence": 90.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "10 tablets",
+        "candidates": [
+          {
+            "value": "10 tablets",
+            "sourceText": "Tot: 10 tablets",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "strength": {
+        "value": "5 mg",
+        "candidates": [
+          {
+            "value": "5 mg",
+            "sourceText": "TAB Demo Maple 5 mg",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "dose": {
+        "value": "1 tablet",
+        "candidates": [
+          {
+            "value": "1 tablet",
+            "sourceText": "1 tablet orally twice daily (after meals)",
+            "confidence": 82.0
+          }
+        ]
+      },
+      "route": {
+        "value": "orally",
+        "candidates": [
+          {
+            "value": "orally",
+            "sourceText": "1 tablet orally twice daily (after meals)",
+            "confidence": 82.0
+          }
+        ]
+      },
+      "frequency": {
+        "value": "twice daily",
+        "candidates": [
+          {
+            "value": "twice daily",
+            "sourceText": "1 tablet orally twice daily (after meals)",
+            "confidence": 82.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "TAB",
+        "candidates": [
+          {
+            "value": "TAB",
+            "sourceText": "TAB Demo Maple 5 mg",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    },
+    {
+      "name": {
+        "value": "TAB Demo Cedar 10 mg",
+        "candidates": [
+          {
+            "value": "TAB Demo Cedar 10 mg",
+            "sourceText": "2) TAB Demo Cedar 10 mg",
+            "confidence": 94.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "2 tablets orally every 8 hours",
+        "candidates": [
+          {
+            "value": "2 tablets orally every 8 hours",
+            "sourceText": "2 tablets orally every 8 hours",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "",
+        "candidates": []
+      },
+      "duration": {
+        "value": "5 days",
+        "candidates": [
+          {
+            "value": "5 days",
+            "sourceText": "5 days",
+            "confidence": 94.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "10 mg",
+        "candidates": [
+          {
+            "value": "10 mg",
+            "sourceText": "TAB Demo Cedar 10 mg",
+            "confidence": 94.0
+          }
+        ]
+      },
+      "dose": {
+        "value": "2 tablets",
+        "candidates": [
+          {
+            "value": "2 tablets",
+            "sourceText": "2 tablets orally every 8 hours",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "route": {
+        "value": "orally",
+        "candidates": [
+          {
+            "value": "orally",
+            "sourceText": "2 tablets orally every 8 hours",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "frequency": {
+        "value": "every 8 hours",
+        "candidates": [
+          {
+            "value": "every 8 hours",
+            "sourceText": "2 tablets orally every 8 hours",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "TAB",
+        "candidates": [
+          {
+            "value": "TAB",
+            "sourceText": "TAB Demo Cedar 10 mg",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    },
+    {
+      "name": {
+        "value": "TAB Demo Harbor 15 mg",
+        "candidates": [
+          {
+            "value": "TAB Demo Harbor 15 mg",
+            "sourceText": "3) TAB Demo Harbor 15 mg",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "3 tablets orally once daily (after meals)",
+        "candidates": [
+          {
+            "value": "3 tablets orally once daily (after meals)",
+            "sourceText": "3 tablets orally once daily (after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "after meals",
+        "candidates": [
+          {
+            "value": "after meals",
+            "sourceText": "(after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "duration": {
+        "value": "6 days",
+        "candidates": [
+          {
+            "value": "6 days",
+            "sourceText": "6 days",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "15 mg",
+        "candidates": [
+          {
+            "value": "15 mg",
+            "sourceText": "TAB Demo Harbor 15 mg",
+            "confidence": 95.0
+          }
+        ]
+      },
+      "dose": {
+        "value": "3 tablets",
+        "candidates": [
+          {
+            "value": "3 tablets",
+            "sourceText": "3 tablets orally once daily (after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "route": {
+        "value": "orally",
+        "candidates": [
+          {
+            "value": "orally",
+            "sourceText": "3 tablets orally once daily (after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "frequency": {
+        "value": "once daily",
+        "candidates": [
+          {
+            "value": "once daily",
+            "sourceText": "3 tablets orally once daily (after meals)",
+            "confidence": 96.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "TAB",
+        "candidates": [
+          {
+            "value": "TAB",
+            "sourceText": "TAB Demo Harbor 15 mg",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    }
+  ],
+  "issues": [],
+  "processingMs": 1795,
+  "settings": {
+    "enhance": true,
+    "rotation": 0,
+    "layout": "detect"
+  },
+  "scope": "Printed English OCR review draft; not a treatment plan."
+}

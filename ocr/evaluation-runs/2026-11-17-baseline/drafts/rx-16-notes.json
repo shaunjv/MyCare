@@ -1,0 +1,359 @@
+{
+  "schema": "careguide-ocr-document-local-v1",
+  "documentType": "notes",
+  "status": "needs_review",
+  "confirmed": false,
+  "rawText": "FICTIONAL PRESCRIPTION / OCR EVALUATION ONLY\nOutpatient record\nPatient Name: Robin Demo Patient ID: DEMO-P016\nPrescription Date: 16 October 2026 Prescriber: Dr. Morgan Sample\nClinic: Demo Harbor Hospital Specialty: General Practice\nADV\nTAB Demo Orchard 5 mg 1-1-1 X 4 days after meals\nSYP Demo River 5 mL 0-0-1 X 5 days\nReview after 2 weeks\nDEMO DOCUMENT 16 | NOCLINICAL USE | PAGE 1 OF 1",
+  "fields": {
+    "patient": {
+      "value": "Robin Demo",
+      "candidates": [
+        {
+          "value": "Robin Demo",
+          "sourceText": "Patient Name: Robin Demo Patient ID: DEMO-P016",
+          "confidence": 92.0
+        },
+        {
+          "value": "Robin Demo",
+          "sourceText": "Patient Name: Robin Demo",
+          "confidence": 96.0
+        }
+      ]
+    },
+    "patient_id": {
+      "value": "DEMO-P016",
+      "candidates": [
+        {
+          "value": "DEMO-P016",
+          "sourceText": "Patient Name: Robin Demo Patient ID: DEMO-P016",
+          "confidence": 91.0
+        }
+      ]
+    },
+    "prescription_date": {
+      "value": "16 October 2026 Prescriber: Dr. Morgan Sample",
+      "candidates": [
+        {
+          "value": "16 October 2026 Prescriber: Dr. Morgan Sample",
+          "sourceText": "Prescription Date: 16 October 2026 Prescriber: Dr. Morgan Sample",
+          "confidence": 92.0
+        }
+      ]
+    },
+    "advice": {
+      "value": "",
+      "candidates": []
+    },
+    "follow_up": {
+      "value": "Review after 2 weeks",
+      "candidates": [
+        {
+          "value": "Review after 2 weeks",
+          "sourceText": "Review after 2 weeks",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "prescriber": {
+      "value": "",
+      "candidates": []
+    },
+    "facility": {
+      "value": "",
+      "candidates": [
+        {
+          "value": "Demo Harbor Hospital Specialty: General Practice",
+          "sourceText": "Clinic: Demo Harbor Hospital Specialty: General Practice",
+          "confidence": 95.0
+        },
+        {
+          "value": "Demo Harbor Hospital",
+          "sourceText": "Clinic: Demo Harbor Hospital",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "prescription_reference": {
+      "value": "",
+      "candidates": []
+    },
+    "visit_reference": {
+      "value": "",
+      "candidates": []
+    },
+    "specialty": {
+      "value": "General Practice",
+      "candidates": [
+        {
+          "value": "General Practice",
+          "sourceText": "Clinic: Demo Harbor Hospital Specialty: General Practice",
+          "confidence": 95.0
+        }
+      ]
+    },
+    "age": {
+      "value": "",
+      "candidates": []
+    },
+    "sex": {
+      "value": "",
+      "candidates": []
+    },
+    "gender": {
+      "value": "",
+      "candidates": []
+    },
+    "date_of_birth": {
+      "value": "",
+      "candidates": []
+    },
+    "registration_number": {
+      "value": "",
+      "candidates": []
+    },
+    "qualification": {
+      "value": "",
+      "candidates": []
+    },
+    "prescriber_department": {
+      "value": "",
+      "candidates": []
+    },
+    "facility_department": {
+      "value": "",
+      "candidates": []
+    }
+  },
+  "medicines": [
+    {
+      "name": {
+        "value": "TAB Demo Orchard",
+        "candidates": [
+          {
+            "value": "TAB Demo Orchard",
+            "sourceText": "TAB Demo Orchard 5 mg 1-1-1 X 4 days after meals",
+            "confidence": 93.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "5 mg 1-1-1 X 4 days after meals",
+        "candidates": [
+          {
+            "value": "5 mg 1-1-1 X 4 days after meals",
+            "sourceText": "TAB Demo Orchard 5 mg 1-1-1 X 4 days after meals",
+            "confidence": 93.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "after meals",
+        "candidates": [
+          {
+            "value": "after meals",
+            "sourceText": "TAB Demo Orchard 5 mg 1-1-1 X 4 days after meals",
+            "confidence": 93.0
+          }
+        ]
+      },
+      "duration": {
+        "value": "4 days",
+        "candidates": [
+          {
+            "value": "4 days",
+            "sourceText": "TAB Demo Orchard 5 mg 1-1-1 X 4 days after meals",
+            "confidence": 93.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "5 mg",
+        "candidates": [
+          {
+            "value": "5 mg",
+            "sourceText": "5 mg 1-1-1 X 4 days after meals",
+            "confidence": 93.0
+          }
+        ]
+      },
+      "dose": {
+        "value": "",
+        "candidates": []
+      },
+      "route": {
+        "value": "",
+        "candidates": []
+      },
+      "frequency": {
+        "value": "1-1-1",
+        "candidates": [
+          {
+            "value": "1-1-1",
+            "sourceText": "5 mg 1-1-1 X 4 days after meals",
+            "confidence": 93.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "TAB",
+        "candidates": [
+          {
+            "value": "TAB",
+            "sourceText": "TAB Demo Orchard",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    },
+    {
+      "name": {
+        "value": "SYP Demo River",
+        "candidates": [
+          {
+            "value": "SYP Demo River",
+            "sourceText": "SYP Demo River 5 mL 0-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "dosage": {
+        "value": "5 mL 0-0-1 X 5 days",
+        "candidates": [
+          {
+            "value": "5 mL 0-0-1 X 5 days",
+            "sourceText": "SYP Demo River 5 mL 0-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "food_timing": {
+        "value": "",
+        "candidates": []
+      },
+      "duration": {
+        "value": "5 days",
+        "candidates": [
+          {
+            "value": "5 days",
+            "sourceText": "SYP Demo River 5 mL 0-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "quantity": {
+        "value": "",
+        "candidates": []
+      },
+      "strength": {
+        "value": "",
+        "candidates": []
+      },
+      "dose": {
+        "value": "5 mL",
+        "candidates": [
+          {
+            "value": "5 mL",
+            "sourceText": "5 mL 0-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "route": {
+        "value": "",
+        "candidates": []
+      },
+      "frequency": {
+        "value": "0-0-1",
+        "candidates": [
+          {
+            "value": "0-0-1",
+            "sourceText": "5 mL 0-0-1 X 5 days",
+            "confidence": 88.0
+          }
+        ]
+      },
+      "brand_name": {
+        "value": "",
+        "candidates": []
+      },
+      "generic_name": {
+        "value": "",
+        "candidates": []
+      },
+      "medicine_type": {
+        "value": "SYP",
+        "candidates": [
+          {
+            "value": "SYP",
+            "sourceText": "SYP Demo River",
+            "confidence": null
+          }
+        ]
+      },
+      "instructions": {
+        "value": "",
+        "candidates": []
+      },
+      "refills": {
+        "value": "",
+        "candidates": []
+      },
+      "as_needed": {
+        "value": null,
+        "candidates": []
+      },
+      "indication": {
+        "value": "",
+        "candidates": []
+      }
+    }
+  ],
+  "issues": [
+    {
+      "field": null,
+      "code": "notes_review",
+      "message": "Compare each medicine and its full instructions with the source, including conditional and wrapped text. Leave unstated durations blank."
+    },
+    {
+      "field": "facility",
+      "row": null,
+      "code": "conflict",
+      "message": "Conflicting facility values. Check the source."
+    }
+  ],
+  "processingMs": 1346,
+  "settings": {
+    "enhance": true,
+    "rotation": 0,
+    "layout": "detect"
+  },
+  "scope": "Printed English OCR review draft; not a treatment plan."
+}
