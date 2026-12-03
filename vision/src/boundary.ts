@@ -11,6 +11,8 @@ export interface LocalSessionResult {
   endedAt: string;
   outcome: Outcome;
   repetitions: number;
+  bestHoldSeconds?: number;
+  basePositionDetections?: number;
   arm: 'left' | 'right';
   pauses: number;
   // Optional for compatibility with older local demo downloads; pauses is still the total.

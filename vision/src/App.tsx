@@ -30,7 +30,7 @@ function cameraError(error: unknown) {
   return 'The camera or pose model could not start. Check your connection and camera availability, then try again.';
 }
 
-export default function App({visible = true}: {visible?: boolean}) {
+export default function App({visible = true, onSession}: {visible?: boolean; onSession?: (session: LocalSessionResult) => void}) {
   const [status, setStatus] = useState<Status>('idle');
   const [tracking, setTracking] = useState<Tracking>('inactive');
   const [side, setSide] = useState<ArmSide>('right');
@@ -79,13 +79,14 @@ export default function App({visible = true}: {visible?: boolean}) {
     generation.current += 1;
     releaseCamera();
     const session = sessionRef.current;
-    setResult({ schema: 'careguide-local-demo-v1', sessionId: session.id, planId: bird ? 'local-bird-dog-experiment' : mockInput.planId, planVersion: mockInput.planVersion,
+    const completedResult: LocalSessionResult = { schema: 'careguide-local-demo-v1', sessionId: session.id, planId: bird ? 'local-bird-dog-experiment' : mockInput.planId, planVersion: mockInput.planVersion,
       startedAt: session.start, endedAt: new Date().toISOString(), outcome, repetitions: trackerRef.current.repetitions, arm: side,
       pauses: session.pauses, userPauses: session.userPauses, automaticPauses: session.automaticPauses,
       trackingLossEvents: session.lost, uncertainFrames: session.uncertain, processedFrames: session.frames,
       meanInferenceMs: session.frames ? Math.round(session.inferenceTotal / session.frames) : null,
       ...(bird ? {basePositionDetections: cues.current.baseEntries, bestHoldSeconds: hold.current.best / 1000} : {}),
-      evidenceSource: 'automated-experimental-pose-estimate', reason });
+      evidenceSource: 'automated-experimental-pose-estimate', reason };
+    setResult(completedResult); onSession?.(completedResult);
     updateStatus('ended'); setTracking('inactive'); setAngle(null); setMessage(reason);
   }
 
