@@ -1,0 +1,9 @@
+Testing MyCare database functions...
+PASS: add_patient
+PASS: get_patient
+PASS: search_patients
+PASS: list_all_patients
+PASS: add_prescription
+PASS: get_patient_prescriptions
+
+ALL SIX FUNCTION TESTS PASSED!
