@@ -1,0 +1,8 @@
+
+========== MYCARE DATA VALIDATION ==========
+Patients checked: 20
+Prescriptions checked: 20
+
+All validation checks passed!
+
+============================================

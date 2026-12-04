@@ -1,0 +1,21 @@
+patient_code,prescription_date,prescriber,specialty,facility,medicine_name,dosage,strength,frequency,duration,quantity,food_timing,instructions
+KC001,2026-11-01,Dr Sharma,General Medicine,City Clinic,TEST-MED-A,1 tablet,500 mg,Once daily,3 days,3,After food
+KC002,2026-11-02,Dr Rao,General Medicine,City Clinic,TEST-MED-B,1 tablet,10 mg,Twice daily,5 days,10,After food
+KC003,2026-11-03,Dr Kumar,General Medicine,Health Centre,TEST-MED-C,1 tablet,250 mg,Once daily,7 days,7,After food
+KC004,2026-11-04,Dr Shetty,General Medicine,Health Centre,TEST-MED-A,1 tablet,500 mg,Once daily,3 days,3,After food
+KC005,2026-11-05,Dr Mehta,General Medicine,City Clinic,TEST-MED-D,1 tablet,5 mg,Once daily,5 days,5,Before food
+KC006,2026-11-06,Dr Verma,General Medicine,City Clinic,TEST-MED-B,1 tablet,10 mg,Twice daily,3 days,6,After food
+KC007,2026-11-07,Dr Reddy,General Medicine,Health Centre,TEST-MED-C,1 tablet,250 mg,Once daily,5 days,5,After food
+KC008,2026-11-08,Dr Nair,General Medicine,Health Centre,TEST-MED-A,1 tablet,500 mg,Once daily,3 days,3,After food
+KC009,2026-11-09,Dr Patel,General Medicine,City Clinic,TEST-MED-D,1 tablet,5 mg,Once daily,7 days,7,Before food
+KC010,2026-11-10,Dr Joshi,General Medicine,City Clinic,TEST-MED-B,1 tablet,10 mg,Twice daily,5 days,10,After food
+KC011,2026-11-11,Dr Rao,General Medicine,Health Centre,TEST-MED-C,1 tablet,250 mg,Once daily,3 days,3,After food
+KC012,2026-11-12,Dr Shetty,General Medicine,City Clinic,TEST-MED-A,1 tablet,500 mg,Once daily,5 days,5,After food
+KC013,2026-11-13,Dr Kumar,General Medicine,Health Centre,TEST-MED-D,1 tablet,5 mg,Once daily,3 days,3,Before food
+KC014,2026-11-14,Dr Reddy,General Medicine,City Clinic,TEST-MED-B,1 tablet,10 mg,Twice daily,7 days,14,After food
+KC015,2026-11-15,Dr Gupta,General Medicine,Health Centre,TEST-MED-C,1 tablet,250 mg,Once daily,5 days,5,After food
+KC016,2026-11-16,Dr Menon,General Medicine,City Clinic,TEST-MED-A,1 tablet,500 mg,Once daily,3 days,3,After food
+KC017,2026-11-17,Dr Hegde,General Medicine,Health Centre,TEST-MED-D,1 tablet,5 mg,Once daily,5 days,5,Before food
+KC018,2026-11-18,Dr Shah,General Medicine,City Clinic,TEST-MED-B,1 tablet,10 mg,Twice daily,3 days,6,After food
+KC019,2026-11-19,Dr Naik,General Medicine,Health Centre,TEST-MED-C,1 tablet,250 mg,Once daily,7 days,7,After food
+KC020,2026-11-20,Dr Menon,General Medicine,City Clinic,TEST-MED-A,1 tablet,500 mg,Once daily,3 days,3,After food

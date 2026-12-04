@@ -1,0 +1,21 @@
+patient_code,full_name,date_of_birth,age,sex,phone,address,notes
+KC001,Rahul Sharma,1998-04-12,28,Male,TEST-001,Bengaluru,Test patient
+KC002,Ananya Rao,1995-08-21,31,Female,TEST-002,Mysuru,Test patient
+KC003,Arjun Kumar,1981-02-15,45,Male,TEST-003,Hubballi,Test patient
+KC004,Priya Shetty,2004-06-10,22,Female,TEST-004,Mangaluru,Test patient
+KC005,Rohan Mehta,1966-11-03,60,Male,TEST-005,Bengaluru,Test patient
+KC006,Neha Verma,1995-01-18,31,Female,TEST-006,Belagavi,Test patient
+KC007,Vikram Reddy,1974-09-25,52,Male,TEST-007,Bengaluru,Test patient
+KC008,Divya Nair,2000-03-14,26,Female,TEST-008,Mysuru,Test patient
+KC009,Karan Patel,1987-12-07,39,Male,TEST-009,Dharwad,Test patient
+KC010,Sneha Joshi,1985-05-19,41,Female,TEST-010,Bengaluru,Test patient
+KC011,Aditya Rao,2007-07-22,19,Male,TEST-011,Tumakuru,Test patient
+KC012,Meera Shetty,1959-10-11,67,Female,TEST-012,Udupi,Test patient
+KC013,Anil Kumar,1971-01-30,55,Male,TEST-013,Kalaburagi,Test patient
+KC014,Kavya Reddy,1997-11-16,29,Female,TEST-014,Bengaluru,Test patient
+KC015,Sanjay Gupta,1978-04-09,48,Male,TEST-015,Mysuru,Test patient
+KC016,Pooja Menon,1990-08-27,36,Female,TEST-016,Mangaluru,Test patient
+KC017,Manoj Hegde,1963-02-05,63,Male,TEST-017,Shivamogga,Test patient
+KC018,Ishita Shah,2002-09-13,24,Female,TEST-018,Bengaluru,Test patient
+KC019,Deepak Naik,1983-06-24,43,Male,TEST-019,Hassan,Test patient
+KC020,Ananya Menon,1994-12-02,32,Female,TEST-020,Belagavi,Test patient

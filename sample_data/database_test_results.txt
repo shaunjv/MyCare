@@ -1,0 +1,5 @@
+Patient: Test Patient
+Prescription: Dr Test
+Medicine: Test Medicine
+
+All database tests passed!
